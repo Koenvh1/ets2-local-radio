@@ -569,12 +569,6 @@ var country_properties = {
         code: "us-ca",
         relative_radius: 0.3
     },
-    "diablo": {
-        name: "Diablo",
-        name_english: "Diablo",
-        code: "us-wa",
-        relative_radius: 0.5
-    },
     "dodge_city": {
         name: "Dodge City",
         name_english: "Dodge City",
@@ -682,6 +676,12 @@ var country_properties = {
         name_english: "Evanston",
         code: "us-wy",
         relative_radius: 0.5
+    },
+    "everett": {
+        name: "Everett",
+        name_english: "Everett",
+        code: "us-wa",
+        relative_radius: 1
     },
     "faith": {
         name: "Faith",
@@ -1031,9 +1031,9 @@ var country_properties = {
         code: "us-mo",
         relative_radius: 0.9
     },
-    "kennewick_pendleton": {
-        name: "Kennewick/Pendleton",
-        name_english: "Kennewick/Pendleton",
+    "kennewick": {
+        name: "Kennewick",
+        name_english: "Kennewick",
         code: "us-wa",
         relative_radius: 0.7
     },
@@ -1564,6 +1564,12 @@ var country_properties = {
         name_english: "Pecos",
         code: "us-tx",
         relative_radius: 0.6
+    },
+    "pendleton": {
+        name: "Pendleton",
+        name_english: "Pendleton",
+        code: "us-or",
+        relative_radius: 0.7
     },
     "peoria": {
         name: "Peoria",
@@ -2615,9 +2621,6 @@ var city_properties = {
     "desert_center": {
         relative_whitenoise: 0.95
     },
-    "diablo": {
-        relative_whitenoise: 0.95
-    },
     "dodge_city": {
         relative_whitenoise: 0.95
     },
@@ -2671,6 +2674,9 @@ var city_properties = {
     },
     "evanston": {
         relative_whitenoise: 0.85
+    },
+    "everett": {
+        relative_whitenoise: 1
     },
     "faith": {
         relative_whitenoise: 0.95
@@ -2847,9 +2853,6 @@ var city_properties = {
     },
     "kansas_city": {
         relative_whitenoise: 0.95
-    },
-    "kennewick_pendleton": {
-        relative_whitenoise: 0.85
     },
     "kerrville": {
         relative_whitenoise: 0.95
@@ -4372,14 +4375,6 @@ var cities = [
         "z": "19905.4"
     },
     {
-        "gameName": "diablo",
-        "realName": "Diablo",
-        "country": "diablo",
-        "x": "-93493.5",
-        "y": "49.1725",
-        "z": "-67364.4"
-    },
-    {
         "gameName": "dodge_city",
         "realName": "Dodge City",
         "country": "dodge_city",
@@ -4530,6 +4525,14 @@ var cities = [
         "x": "-60461",
         "y": "124.699",
         "z": "-18638.7"
+    },
+    {
+        "gameName": "everett",
+        "realName": "Everett",
+        "country": "everett",
+        "x": "-98694.03",
+        "y": "4.3125",
+        "z": "-65622.18"
     },
     {
         "gameName": "faith",
@@ -5070,7 +5073,7 @@ var cities = [
     {
         "gameName": "kennewick",
         "realName": "Kennewick",
-        "country": "kennewick_pendleton",
+        "country": "kennewick",
         "x": "-89029.3",
         "y": "68.645",
         "z": "-53557.5"
@@ -5326,7 +5329,7 @@ var cities = [
     {
         "gameName": "longview",
         "realName": "Longview",
-        "country": "portland",
+        "country": "longview",
         "x": "-103165",
         "y": "30.18",
         "z": "-57231.5"
@@ -5774,7 +5777,7 @@ var cities = [
     {
         "gameName": "olympia",
         "realName": "Olympia",
-        "country": "seattle",
+        "country": "olympia",
         "x": "-103161",
         "y": "49.8525",
         "z": "-61813"
@@ -5886,7 +5889,7 @@ var cities = [
     {
         "gameName": "pendleton",
         "realName": "Pendleton",
-        "country": "kennewick_pendleton",
+        "country": "pendleton",
         "x": "-90510.3",
         "y": "100.761",
         "z": "-47812.9"
@@ -6702,7 +6705,7 @@ var cities = [
     {
         "gameName": "tacoma",
         "realName": "Tacoma",
-        "country": "seattle",
+        "country": "tacoma",
         "x": "-100595",
         "y": "80",
         "z": "-60834.9"
@@ -6874,14 +6877,6 @@ var cities = [
         "x": "-5465.2",
         "y": "113.414",
         "z": "42150.9"
-    },
-    {
-        "gameName": "wallace",
-        "realName": "Wallace",
-        "country": "spokane",
-        "x": "-76900.3",
-        "y": "85.5161",
-        "z": "-55897.9"
     },
     {
         "gameName": "waterloo",
