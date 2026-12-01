@@ -1007,6 +1007,11 @@ var stations = {/*
             url: "https://icecast-qmusicbe-cdp.triple-it.nl/joe_80s_90s.aac"
         },
         {
+            name: "JOE Christmas",
+            logo: "stations/images-europe/belgium-nl/Joe Christmas.png",
+            url: "https://audio-streaming.joe.be/joe-christmas.aac"
+        },
+        {
             name: "JOE Easy",
             logo: "stations/images-europe/belgium-nl/JOE Easy.png",
             url: "https://icecast-qmusicbe-cdp.triple-it.nl/joe_easy.aac"
@@ -1015,6 +1020,11 @@ var stations = {/*
             name: "JOE Gold",
             logo: "stations/images-europe/belgium-nl/JOE Gold.png",
             url: "https://icecast-qmusicbe-cdp.triple-it.nl/joe-gold.aac"
+        },
+        {
+            name: "Libelle Radio",
+            logo: "stations/images-europe/belgium-nl/Libelle Radio.png",
+            url: "https://stream.libelle.be/libelle_livestream.aac"
         },
         {
             name: "MENTpop",
@@ -1070,11 +1080,6 @@ var stations = {/*
             name: "TOPradio",
             logo: "stations/images-europe/belgium-nl/TOPradio.png",
             url: "https://str.topradio.be/topradio.aac"
-        },
-        {
-            name: "TOP2",
-            logo: "stations/images-europe/belgium-nl/TOP2.png",
-            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_ZILLION_SC"
         },
         {
             name: "Willy",
@@ -7858,11 +7863,6 @@ var stations = {/*
             url: "http://playerservices.streamtheworld.com/api/livestream-redirect/KINKAAC_SC",
         },
         {
-            name: "KINK DISTORTION",
-            logo: "stations/images-europe/netherlands/KINK DISTORTION.png",
-            url: "http://playerservices.streamtheworld.com/api/livestream-redirect/KINK_DISTORTIONAAC_SC",
-        },
-        {
             name: "KISS FM",
             logo: "stations/images-europe/netherlands/KISS FM.png",
             url: "https://stream.kissfm.nl/kissfm"
@@ -7989,7 +7989,7 @@ var stations = {/*
         },
         {
             name: "Sky Radio",
-            logo: "stations/images-europe/netherlands/Sky Radio.png",
+            logo: "stations/images-europe/netherlands/Sky Radio_christmas.png",
             url: "http://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIOAAC_SC",
         },
         {

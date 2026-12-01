@@ -4518,6 +4518,14 @@ var cities = [
         "z": "44330"
     },
     {
+        "gameName": "jurmala",
+        "realName": "Jūrmala",
+        "country": "latvia",
+        "x": "41839.19",
+        "y": "51.31641",
+        "z": "-37624.14"
+    },
+    {
         "gameName": "jyvaskyla",
         "realName": "Jyväskylä",
         "country": "finland",
@@ -6476,14 +6484,6 @@ var cities = [
         "x": "3550.63",
         "y": "90.9375",
         "z": "-72880.9"
-    },
-    {
-        "gameName": "tukums",
-        "realName": "Tukums",
-        "country": "latvia",
-        "x": "41200.5",
-        "y": "70.5703",
-        "z": "-37187.2"
     },
     {
         "gameName": "uelzen",
@@ -10908,6 +10908,14 @@ var cities_pm283 = [
         "x": "21361.02",
         "y": "76.58594",
         "z": "-7754.898"
+    },
+    {
+        "gameName": "laspalmas",                    // overlaps with Brackenreach
+        "realName": "Las Palmas de Gran Canaria",   // disable during Halloween event
+        "country": "spain",
+        "x": "-145371.8",
+        "y": "73.77734",
+        "z": "97144.64"
     },
     {
         "gameName": "lodingen",
