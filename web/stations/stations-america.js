@@ -112637,6 +112637,7 @@ var stations = {/*
             name: "Ocean 98.5",
             logo: "stations/images-america/canada/victoria/Ocean 98.5.png",
             url: "http://192.99.6.159:3900/index.php?ats=https://rogers-hls.leanstream.co/rogers/vic985.stream/icy",
+            format: ["seasonal", "christmas_music"],
             callsign: "CIOC-FM",
             frequency: "98.5",
         },
