@@ -509,12 +509,6 @@ var country_properties = {
         code: "us-ia",
         relative_radius: 0.8
     },
-    "dayville": {
-        name: "Dayville",
-        name_english: "Dayville",
-        code: "us-or",
-        relative_radius: 0.4
-    },
     "de_queen": {
         name: "De Queen",
         name_english: "De Queen",
@@ -2207,6 +2201,12 @@ var country_properties = {
         code: "us-tx",
         relative_radius: 0.75
     },
+    "vancouver": {
+        name: "Vancouver",
+        name_english: "Vancouver",
+        code: "us-wa",
+        relative_radius: 1
+    },
     "vernal": {
         name: "Vernal",
         name_english: "Vernal",
@@ -2589,9 +2589,6 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "davenport": {
-        relative_whitenoise: 0.95
-    },
-    "dayville": {
         relative_whitenoise: 0.95
     },
     "de_queen": {
@@ -3445,6 +3442,9 @@ var city_properties = {
     "van_horn": {
         relative_whitenoise: 0.95
     },
+    "vancouver": {
+        relative_whitenoise: 1
+    },
     "vernal": {
         relative_whitenoise: 0.85
     },
@@ -4018,9 +4018,9 @@ var cities = [
         "gameName": "casper",
         "realName": "Casper",
         "country": "casper",
-        "x": "-41501.4",
-        "y": "165.318",
-        "z": "-25775"
+        "x": "-42366.52",
+        "y": "68.53125",
+        "z": "-24677.605"
     },
     {
         "gameName": "cda",
@@ -4293,14 +4293,6 @@ var cities = [
         "x": "23254.2",
         "y": "81.375",
         "z": "-15124.5"
-    },
-    {
-        "gameName": "dayville",
-        "realName": "Dayville",
-        "country": "dayville",
-        "x": "-94432.28",
-        "y": "50",
-        "z": "-43678.32"
     },
     {
         "gameName": "de_queen",
@@ -4869,14 +4861,6 @@ var cities = [
         "x": "-106360",
         "y": "84.146",
         "z": "-26962.8"
-    },
-    {
-        "gameName": "hilt",
-        "realName": "Hilt",
-        "country": "medford",
-        "x": "-110151",
-        "y": "62.8512",
-        "z": "-30511"
     },
     {
         "gameName": "hobbs",
@@ -5538,9 +5522,9 @@ var cities = [
         "gameName": "medford",
         "realName": "Medford",
         "country": "medford",
-        "x": "-110683",
-        "y": "91.8906",
-        "z": "-35739.2"
+        "x": "-110682.68",
+        "y": "41.890625",
+        "z": "-35759.156"
     },
     {
         "gameName": "midland_odessa",
@@ -6845,6 +6829,14 @@ var cities = [
         "x": "-42493.9",
         "y": "160.617",
         "z": "44906.2"
+    },
+    {
+        "gameName": "vancouver",
+        "realName": "Vancouver",
+        "country": "vancouver",
+        "x": "-102674.66",
+        "y": "8",
+        "z": "-55304.742"
     },
     {
         "gameName": "vernal",
