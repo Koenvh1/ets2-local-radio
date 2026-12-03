@@ -311,6 +311,12 @@ var country_properties = {
         code: "us-nm",
         relative_radius: 0.6
     },
+    "carson_city": {
+        name: "Carson City",
+        name_english: "Carson City",
+        code: "us-nv",
+        relative_radius: 0.8
+    },
     "casper": {
         name: "Casper",
         name_english: "Casper",
@@ -496,12 +502,6 @@ var country_properties = {
         name_english: "Dallas/Fort Worth",
         code: "us-tx",
         relative_radius: 1.0
-    },
-    "dateland": {
-        name: "Dateland",
-        name_english: "Dateland",
-        code: "us-az",
-        relative_radius: 0.5
     },
     "davenport": {
         name: "Davenport",
@@ -1049,12 +1049,6 @@ var country_properties = {
         code: "us-az",
         relative_radius: 0.7
     },
-    "kingman_lake_havasu_city": {
-        name: "Kingman/Lake Havasu City",
-        name_english: "Kingman/Lake Havasu City",
-        code: "us-az",
-        relative_radius: 0.9
-    },
     "kirksville": {
         name: "Kirksville",
         name_english: "Kirksville",
@@ -1325,6 +1319,12 @@ var country_properties = {
         code: "us-or",
         relative_radius: 0.7
     },
+    "mexicali": {
+        name: "Mexicali",
+        name_english: "Mexicali",
+        code: "mx-bcn",
+        relative_radius: 0.5
+    },
     "midland_odessa": {
         name: "Midland/Odessa",
         name_english: "Midland/Odessa",
@@ -1473,6 +1473,12 @@ var country_properties = {
         name: "North Platte",
         name_english: "North Platte",
         code: "us-ne",
+        relative_radius: 0.6
+    },
+    "ojinaga": {
+        name: "Ojinaga",
+        name_english: "Ojinaga",
+        code: "mx-chh",
         relative_radius: 0.6
     },
     "oklahoma_city": {
@@ -1643,29 +1649,11 @@ var country_properties = {
         code: "us-az",
 		relative_radius: 0.7,
     },
-    "prescott_flagstaff": {
-        name: "Prescott",
-        name_english: "Prescott",
-        code: "us-az",
-		relative_radius: 0.7,
-    },
-    "prescott_phoenix": {
-        name: "Phoenix",
-        name_english: "Phoenix",
-        code: "us-az",
-		relative_radius: 0.7,
-    },
     "price": {
         name: "Price",
         name_english: "Price",
         code: "us-ut",
         relative_radius: 0.7
-    },
-    "princeton": {
-        name: "Princeton",
-        name_english: "Princeton",
-        code: "us-mo",
-        relative_radius: 0.5
     },
     "provo": {
         name: "Provo",
@@ -1696,12 +1684,6 @@ var country_properties = {
         name_english: "Quincy",
         code: "us-il",
         relative_radius: 0.7
-    },
-    "rachel": {
-        name: "Rachel",
-        name_english: "Rachel",
-        code: "us-nv",
-        relative_radius: 0.6
     },
     "rangely": {
         name: "Rangely",
@@ -2147,12 +2129,6 @@ var country_properties = {
         code: "us-nm",
         relative_radius: 0.5
     },
-    "tuba_city": {
-        name: "Tuba City",
-        name_english: "Tuba City",
-        code: "us-az",
-        relative_radius: 0.4
-    },
     "tucson": {
         name: "Tucson",
         name_english: "Tucson",
@@ -2585,9 +2561,6 @@ var city_properties = {
     "dallas_fort_worth": {
         relative_whitenoise: 0.95
     },
-    "dateland": {
-        relative_whitenoise: 0.85
-    },
     "davenport": {
         relative_whitenoise: 0.95
     },
@@ -2858,9 +2831,6 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "kingman": {
-        relative_whitenoise: 0.95
-    },
-    "kingman_lake_havasu_city": {
         relative_whitenoise: 0.95
     },
     "kirksville": {
@@ -3160,18 +3130,8 @@ var city_properties = {
         relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
-    "prescott_flagstaff": {
-        relative_whitenoise: 0.95
-    },
-    "prescott_phoenix": {
-        relative_whitenoise: 0.95
-    },
     "price": {
         relative_whitenoise: 0.85
-    },
-    "princeton": {
-		relative_radius: 0.5,
-        relative_whitenoise: 0.95
     },
     "provo": {
         relative_whitenoise: 1
@@ -3186,9 +3146,6 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "quincy_il": {
-        relative_whitenoise: 0.95
-    },
-    "rachel": {
         relative_whitenoise: 0.95
     },
     "rangely": {
@@ -3415,9 +3372,6 @@ var city_properties = {
     "truth_or_consequences": {
         relative_whitenoise: 0.95
     },
-    "tuba_city": {
-        relative_whitenoise: 0.95
-    },
     "tucson": {
         relative_whitenoise: 0.80
     },
@@ -3591,14 +3545,6 @@ var cities = [
         "z": "42174.1"
     },
     {
-        "gameName": "alexandria_la",
-        "realName": "Alexandria",
-        "country": "alexandria_la",
-        "x": "16370.2",
-        "y": "60",
-        "z": "42174.1"
-    },
-    {
         "gameName": "algona",
         "realName": "Algona",
         "country": "algona",
@@ -3653,14 +3599,6 @@ var cities = [
         "x": "-8521.76",
         "y": "56",
         "z": "48694"
-    },
-    {
-        "gameName": "baker",
-        "realName": "Baker",
-        "country": "las_vegas",
-        "x": "-89919.7",
-        "y": "83.7424",
-        "z": "10180.3"
     },
     {
         "gameName": "baker_city",
@@ -4009,7 +3947,7 @@ var cities = [
     {
         "gameName": "carson_city",
         "realName": "Carson City",
-        "country": "reno",
+        "country": "carson_city",
         "x": "-102681",
         "y": "262.479",
         "z": "-13171.5"
@@ -4279,14 +4217,6 @@ var cities = [
         "z": "34026.8"
     },
     {
-        "gameName": "dateland",
-        "realName": "Dateland",
-        "country": "dateland",
-        "x": "-81820.2",
-        "y": "24.894",
-        "z": "28604.3"
-    },
-    {
         "gameName": "davenport",
         "realName": "Davenport",
         "country": "davenport",
@@ -4535,22 +4465,6 @@ var cities = [
         "z": "-35025.98"
     },
     {
-        "gameName": "fallon",
-        "realName": "Fallon",
-        "country": "reno",
-        "x": "-94981.2",
-        "y": "203.214",
-        "z": "-12840.8"
-    },
-    {
-        "gameName": "fallon_nv",
-        "realName": "Fallon",
-        "country": "reno",
-        "x": "-94089.7",
-        "y": "184.324",
-        "z": "-16853.6"
-    },
-    {
         "gameName": "farmington",
         "realName": "Farmington",
         "country": "farmington",
@@ -4677,14 +4591,6 @@ var cities = [
         "x": "-21687.2",
         "y": "86.9297",
         "z": "5757.88"
-    },
-    {
-        "gameName": "gila_bend",
-        "realName": "Gila Bend",
-        "country": "phoenix",
-        "x": "-77809.4",
-        "y": "50.3354",
-        "z": "27710.3"
     },
     {
         "gameName": "gillette",
@@ -5082,17 +4988,9 @@ var cities = [
         "gameName": "kingman",
         "realName": "Kingman",
         "country": "kingman",
-        "x": "-80255.8",
-        "y": "65.603",
-        "z": "13606.3"
-    },
-    {
-        "gameName": "kingman_lake_havasu_city",
-        "realName": "Kingman/Lake Havasu City",
-        "country": "kingman_lake_havasu_city",
-        "x": "-82338",
-        "y": "115.055",
-        "z": "16890.4"
+        "x": "-82341.02",
+        "y": "111.33984",
+        "z": "13453.418"
     },
     {
         "gameName": "kirksville",
@@ -5146,14 +5044,6 @@ var cities = [
         "gameName": "lake_havasu_city",
         "realName": "Lake Havasu City",
         "country": "lake_havasu_city",
-        "x": "-82338",
-        "y": "115.055",
-        "z": "18290.4"
-    },
-    {
-        "gameName": "lake_havasu_city",
-        "realName": "Lake Havasu City",
-        "country": "kingman_lake_havasu_city",
         "x": "-82338",
         "y": "115.055",
         "z": "18290.4"
@@ -5242,9 +5132,9 @@ var cities = [
         "gameName": "las_vegas",
         "realName": "Las Vegas",
         "country": "las_vegas",
-        "x": "-85816.2",
-        "y": "76.7917",
-        "z": "5816.68"
+        "x": "-84781.56",
+        "y": "39.460938",
+        "z": "6493.2695"
     },
     {
         "gameName": "lawton",
@@ -5301,14 +5191,6 @@ var cities = [
         "x": "-67620.3",
         "y": "98.4575",
         "z": "-23411.3"
-    },
-    {
-        "gameName": "longview",
-        "realName": "Longview",
-        "country": "longview",
-        "x": "-103165",
-        "y": "30.18",
-        "z": "-57231.5"
     },
     {
         "gameName": "longview",
@@ -5671,25 +5553,9 @@ var cities = [
         "z": "40093.5"
     },
     {
-        "gameName": "natchitoches",
-        "realName": "Natchitoches",
-        "country": "natchitoches",
-        "x": "15110.3",
-        "y": "55.5",
-        "z": "40093.5"
-    },
-    {
         "gameName": "needles",
         "realName": "Needles",
         "country": "needles",
-        "x": "-85257.7",
-        "y": "34.4319",
-        "z": "14889.6"
-    },
-    {
-        "gameName": "needles",
-        "realName": "Needles",
-        "country": "kingman_lake_havasu_city",
         "x": "-85257.7",
         "y": "34.4319",
         "z": "14889.6"
@@ -5749,14 +5615,6 @@ var cities = [
         "x": "-7446.37",
         "y": "61.5677",
         "z": "18443.3"
-    },
-    {
-        "gameName": "olympia",
-        "realName": "Olympia",
-        "country": "olympia",
-        "x": "-103161",
-        "y": "49.8525",
-        "z": "-61813"
     },
     {
         "gameName": "olympia",
@@ -5983,38 +5841,6 @@ var cities = [
         "z": "18355.9"
     },
     {
-        "gameName": "prescott",
-        "realName": "Prescott",
-        "country": "prescott_flagstaff",
-        "x": "-76411.6",
-        "y": "71.5352",
-        "z": "18355.9"
-    },
-    {
-        "gameName": "prescott",
-        "realName": "Prescott",
-        "country": "prescott_phoenix",
-        "x": "-76411.6",
-        "y": "71.5352",
-        "z": "18355.9"
-    },
-    {
-        "gameName": "prescott_flagstaff",
-        "realName": "North Arizona",
-        "country": "prescott_flagstaff",
-        "x": "-74411.6",
-        "y": "71.5352",
-        "z": "18255.9"
-    },
-    {
-        "gameName": "prescott_phoenix",
-        "realName": "Phoenix",
-        "country": "prescott_phoenix",
-        "x": "-75411.6",
-        "y": "71.5352",
-        "z": "20355.9"
-    },
-    {
         "gameName": "presidio",
         "realName": "Presidio",
         "country": "ojinaga",
@@ -6069,14 +5895,6 @@ var cities = [
         "x": "20943.6",
         "y": "24.2412",
         "z": "-6489.52"
-    },
-    {
-        "gameName": "rachel",
-        "realName": "Rachel",
-        "country": "rachel",
-        "x": "-87034.5",
-        "y": "83.1648",
-        "z": "-1783.4"
     },
     {
         "gameName": "rangely",
@@ -6551,14 +6369,6 @@ var cities = [
         "z": "25677.1"
     },
     {
-        "gameName": "south_las_vegas",
-        "realName": "South Las Vegas",
-        "country": "las_vegas",
-        "x": "-82931.7",
-        "y": "47.725",
-        "z": "10694.9"
-    },
-    {
         "gameName": "spearfish",
         "realName": "Spearfish",
         "country": "spearfish",
@@ -6687,14 +6497,6 @@ var cities = [
         "z": "-60834.9"
     },
     {
-        "gameName": "tacoma",
-        "realName": "Tacoma",
-        "country": "tacoma",
-        "x": "-100595",
-        "y": "80",
-        "z": "-60834.9"
-    },
-    {
         "gameName": "texarkana",
         "realName": "Texarkana",
         "country": "texarkana",
@@ -6757,14 +6559,6 @@ var cities = [
         "x": "-52987.3",
         "y": "83.4137",
         "z": "29697.8"
-    },
-    {
-        "gameName": "tuba_city",
-        "realName": "Tuba City",
-        "country": "tuba_city",
-        "x": "-68471.1",
-        "y": "74.8366",
-        "z": "9649.17"
     },
     {
         "gameName": "tucson",
