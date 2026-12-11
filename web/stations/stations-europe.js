@@ -7978,8 +7978,8 @@ var stations = {/*
             url: "http://playerservices.streamtheworld.com/api/livestream-redirect/DAB01_AAC_SC"
         },
         {
-            name: "Radio Veronica De Beste 90s",
-            logo: "stations/images-europe/netherlands/Radio Veronica De Beste 90s.png",
+            name: "Radio Veronica Non-Stop",
+            logo: "stations/images-europe/netherlands/Radio Veronica Non-Stop.png",
             url: "http://playerservices.streamtheworld.com/api/livestream-redirect/DAB02_AAC_SC"
         },
         {
@@ -8572,7 +8572,7 @@ var stations = {/*
             url: "https://live.rockfm.ro/rockfm.aacp"
         },
         {
-            name: "Virgin Radio",
+            name: "Virgin Radio", // TODO: changes name to Radio 21 on 01.01.27
             logo: "stations/images-europe/romania/Virgin Radio.png",
             url: "https://astreaming.edi.ro:8443/VirginRadio_aac"
         },
@@ -9639,11 +9639,6 @@ var stations = {/*
             url: "https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_aacp"
         },
         {
-            name: "Skärgårdsradion",
-            logo: "stations/images-europe/sweden/Skärgårdsradion.png",
-            url: "https://fm06-ice.stream.khz.se/fm06_mp3"
-        },
-        {
             name: "Sonic Radio",
             logo: "stations/images-europe/sweden/Sonic Radio.png",
             url: "https://wr10-ice.stream.khz.se/wr10_mp3"
@@ -9653,6 +9648,11 @@ var stations = {/*
             logo: "stations/images-europe/sweden/Star FM.png",
             url: "http://fm05-ice.stream.khz.se/fm05_mp3"
         },*/
+        {
+            name: "Svenska Favoriter",
+            logo: "stations/images-europe/sweden/Svenska Favoriter.png",
+            url: "https://fm06-ice.stream.khz.se/fm06_mp3"
+        },
     ],
     "switzerland-de": [
         {
