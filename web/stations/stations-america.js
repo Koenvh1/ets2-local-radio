@@ -63518,8 +63518,9 @@ var stations = {/*
         },
         {
             name: "99.7 KVUT",
-            logo: "stations/images-america/tyler/KFRO.png",
-            url: "http://84.32.44.251/index.php?u=http://streaming.live365.com/a38693"
+            logo: "stations/images-america/tyler/KFRO_christmas.png",
+            url: "http://84.32.44.251/index.php?u=http://streaming.live365.com/a38693",
+            format: ["seasonal", "christmas_music"]
         },
         {
             name: "KERA 100.1",
@@ -82879,11 +82880,11 @@ var stations = {/*
         },*/
         {
             name: "97.1 WASH-FM",
-            logo: "stations/images-america/c2c/washington_dc/97.1 WASH-FM.png",
+            logo: "stations/images-america/c2c/washington_dc/97.1 WASH-FM_christmas.png",
             url: "https://stream.revma.ihrhls.com/zc2501/hls.m3u8",
             callsign: "WASH",
             frequency: "97.1",
-            format: ["pop","ac"],
+            format: ["seasonal", "christmas_music"],
         },
         {
             name: "Air1 97.1-HD2",
