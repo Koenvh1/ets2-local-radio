@@ -15598,11 +15598,6 @@ var stations = {/*
             name: "104.5 K283CT",
             logo: "stations/images-america/de_queen/KDQN 1390.png",
             url: "http://19.shoutstreams.com/proxy/southwestarkdaily1/kdqnam"
-        },
-        {
-            name: "105.5 The Good Path",
-            logo: "stations/images-america/de_queen/105.5 The Good Path.png",
-            url: "https://19.shoutstreams.com/proxy/southwestarkdaily3/kilxfm"
         },*/
         /*
         {
@@ -15613,19 +15608,14 @@ var stations = {/*
         {
             name: "KDQN 92.1",
             logo: "stations/images-america/de_queen/KDQN 92.1.png",
-            url: "https://19.shoutstreams.com/proxy/southwestarkdaily2/kdqnfm",
+            url: "https://cast.streamkast.co/kdqnfm",
             callsign: "KDQN-FM",
             frequency: "92.1",
             format: ["country","country_mix"],
             tower: "7970.498;0;26769.161",
             radius: 0.92947631,
             coverage: {"local":[0.41309524,0.44869683,0.44533443,0.45784521,0.47379389,0.50469635,0.51427211,0.50686087,0.50547867,0.50973068,0.516145,0.52666351,0.54111715,0.54893584,0.54395837,0.51763415,0.51011158,0.50880393,0.51453254,0.52355761,0.50991423,0.50029984,0.4929721,0.47287329,0.45432107,0.43365476,0.4113424,0.39116652,0.37480664,0.36690394,0.35750702,0.38477172],"distant":[0.60440295,0.64754168,0.64598999,0.65775349,0.67485778,0.70691579,0.718318,0.71006348,0.70892776,0.71492806,0.72051741,0.73202194,0.74783982,0.75984856,0.75179372,0.72248428,0.7129315,0.71018345,0.71964742,0.72865184,0.71423192,0.70568004,0.69905187,0.6761967,0.65712198,0.63142004,0.60452437,0.57740545,0.56414438,0.55294718,0.54723963,0.57536986],"fringe":[0.83033681,0.87199953,0.86584769,0.87742337,0.90105324,0.93217146,0.942844,0.93580013,0.93636712,0.94066342,0.94788398,0.96627842,0.98682445,1.0,0.98900888,0.97812241,0.96736234,0.95672788,0.94827969,0.95809819,0.94169771,0.93133783,0.92495481,0.9037356,0.88229737,0.852049,0.82732439,0.81148761,0.79486391,0.78698356,0.77909888,0.80412279]},
-        },/*
-        {
-            name: "KDQN 92.1",
-            logo: "stations/images-america/de_queen/KDQN 92.1.png",
-            url: "https://19.shoutstreams.com/proxy/southwestarkdaily2/kdqnfm"
-        },*/
+        },
         {
             name: "B99.5",
             logo: "stations/images-america/de_queen/B99.5.png",
@@ -15658,6 +15648,14 @@ var stations = {/*
             tower: "7877.167;0;24975.115",
             radius: 1.36258121,
             coverage: {"local":[0.37013154,0.34875395,0.29771191,0.41094405,0.48116554,0.49855107,0.4988398,0.49800985,0.47407548,0.41543727,0.34494301,0.3304865,0.35745736,0.39146956,0.44364558,0.4531243,0.4693771,0.48248831,0.49404125,0.50941132,0.52111404,0.52640224,0.53767693,0.53650424,0.52017753,0.48377065,0.49869474,0.50029347,0.51454648,0.49251267,0.48544753,0.4238052],"distant":[0.58533457,0.55752277,0.48712108,0.62373859,0.69375148,0.71151818,0.71460852,0.71150737,0.69197046,0.62062637,0.55314487,0.52894117,0.56674537,0.59919844,0.65494363,0.66271522,0.68207332,0.69641096,0.71032121,0.72869312,0.73935466,0.74407196,0.75944641,0.75809348,0.73926549,0.69771489,0.71276527,0.71647633,0.73206904,0.70505433,0.69826749,0.63090405],"fringe":[0.82590452,0.80338735,0.72476956,0.86256656,0.92842928,0.94660457,0.95250623,0.94626437,0.92567051,0.8612029,0.80051887,0.77721518,0.81359204,0.84229073,0.88999241,0.89932655,0.91466562,0.92932783,0.94612224,0.96272516,0.97586445,0.98468572,1.0,0.9976531,0.97842391,0.93250199,0.94533118,0.9486456,0.9707065,0.93956959,0.93338101,0.86992634]},
+        },
+        {
+            name: "105.5 The Good Path",
+            logo: "stations/images-america/de_queen/105.5 The Good Path.png",
+            url: "https://cast.streamkast.co/kilxfm",
+            callsign: "KILX",
+            frequency: "105.5",
+            format: ["religious","ccm"],
         },
     ],
     "des_moines": [
@@ -30662,6 +30660,14 @@ var stations = {/*
             format: ["easy_listening"],
         },
         {
+            name: "Radio Tamaulipas 88.9",
+            logo: "stations/images-america/mexico/0_general_logos/Radio Tamaulipas.png",
+            url: "https://streaming.servicioswebmx.com:8100/stream.mp3",
+            callsign: "XHLDO-FM",
+            frequency: "88.9",
+            format: ["public_radio"],
+        },
+        {
             name: "Manantial 89.9",
             logo: "stations/images-america/laredo/Manantial 89.9.png",
             url: "https://ais-sa15.cdnstream1.com/5061_64.aac",
@@ -30706,9 +30712,9 @@ var stations = {/*
             frequency: "94.9",
         },
         {
-            name: "exa 95.7",
-            logo: "stations/images-america/laredo/exa 95.7.png",
-            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEXA_SC",
+            name: "Pure Country 95.7",
+            logo: "stations/images-america/laredo/Pure Country 95.7.png",
+            url: "https://live.amperwave.net/manifest/rcomm-xhbkfmaac-imc/?source=v7player",
             callsign: "XHBK-FM",
             frequency: "95.7",
             format: ["country"],
@@ -30818,11 +30824,6 @@ var stations = {/*
             name: "NotiGAPE 104.1",
             logo: "stations/images-america/0_general_logos/NotiGAPE.png",
             url: "https://soniceuropa.globalstream.pro/8028/stream"
-        },
-        {
-            name: "Radio UAT 104.9",
-            logo: "stations/images-america/laredo/Radio UAT 104.9.png",
-            url: "https://streaming.servicioswebmx.com/8026/stream"
         },
         {
             name: "HOT 106.1",
@@ -67512,12 +67513,64 @@ var stations = {/*
             url: "https://stream.zeno.fm/716web2q0wzuv"
         },*/
     ],
+    "cd_mante": [
+        {
+            name: "Bonita FM 91.1",
+            logo: "stations/images-america/mexico/cd_mante/Bonita FM 91.1.png",
+            url: "https://cast1.my-control-panel.com/proxy/bonita/stream/;stream.mp3",
+            callsign: "XHECM-FM",
+            frequency: "91.1",
+            format: ["pop","ac"],
+        },
+        {
+            name: "exa 91.9",
+            logo: "stations/images-america/mexico/cd_mante/exa 91.9.png",
+            url: "https://cast1.my-control-panel.com/proxy/examante/stream/;stream.mp3",
+            callsign: "XHRLM-FM",
+            frequency: "91.9",
+            format: ["pop","chr"],
+        },
+        {
+            name: "La Chabela 93.9",
+            logo: "stations/images-america/mexico/cd_mante/La Chabela 93.9.png",
+            url: "https://cast1.asurahosting.com/proxy/chabela/stream/;stream.mp3",
+            callsign: "XHYP-FM",
+            frequency: "93.9",
+            format: ["latin","regional_mexican"],
+        },
+        {
+            name: "Radio Tamaulipas 94.9",
+            logo: "stations/images-america/mexico/0_general_logos/Radio Tamaulipas.png",
+            url: "https://streaming.servicioswebmx.com:8100/stream.mp3",
+            callsign: "XHMAE-FM",
+            frequency: "94.9",
+            format: ["public_radio"],
+        },
+        {
+            name: "La Súper Buena 95.7",
+            logo: "stations/images-america/mexico/cd_mante/La Súper Buena 95.7.png",
+            url: "https://cast1.asurahosting.com/proxy/lsb/stream/;stream.mp3",
+            callsign: "XHXO-FM",
+            frequency: "95.7",
+            format: ["latin","regional_mexican"],
+        },
+        {
+            name: "La Jefa 98.7",
+            logo: "stations/images-america/mexico/cd_mante/La Jefa 98.7.png",
+            url: "https://cast1.asurahosting.com/proxy/lajefa/stream/;stream.mp3",
+            callsign: "XHEMY-FM",
+            frequency: "98.7",
+            format: ["latin","regional_mexican"],
+        },
+    ],
     "cd_obregon": [
         {
-            name: "Radio Sonora 89.3",
-            logo: "stations/images-america/mexico/0_general_logos/Radio Sonora.png",
-            url: "https://s2.mexside.net/9150/stream",
-            format: ["public_radio"],
+            name: "La Voz del Rio Yaqui 89.3",
+            logo: "stations/images-america/mexico/guaymas/La Voz del Rio Yaqui 89.3.png",
+            url: "https://radios.inpi.gob.mx:8080/xhcpct",
+            callsign: "XHCPCT-FM",
+            frequency: "89.3",
+            format: ["multicultural"],
         },
         {
             name: "La Invasora 90.5",
@@ -67526,6 +67579,14 @@ var stations = {/*
             callsign: "XHFL-FM",
             frequency: "90.5",
             format: ["latin","regional_mexican"],
+        },
+        {
+            name: "Sonora Grupera 91.7",
+            logo: "stations/images-america/mexico/navojoa/Sonora Grupera 89.7.png",
+            url: "https://www.sonoragrupera.mx/envivo",
+            callsign: "XHCCCJ-FM",
+            frequency: "91.7",
+            format: ["latin","regional_mexican"],            
         },
         {
             name: "Con Madre 92.1",
@@ -67544,6 +67605,30 @@ var stations = {/*
             format: ["latin","regional_mexican"],
         },
         {
+            name: "Radio Sonora 94.7",
+            logo: "stations/images-america/mexico/0_general_logos/Radio Sonora.png",
+            url: "https://s2.mexside.net/9150/stream",
+            callsign: "XHCDO-FM",
+            frequency: "94.7",
+            format: ["public_radio"],
+        },
+        {
+            name: "BFM 95.7",
+            logo: "stations/images-america/mexico/hermosillo/BFM 99.5.png",
+            url: "https://app.sonicpanelradio.com:8520/stream",
+            callsign: "XHCSGJ-FM",
+            frequency: "95.7",
+            format: ["pop","chr"],
+        },
+        {
+            name: "La Número Uno 96.9",
+            logo: "stations/images-america/mexico/hermosillo/La Número Uno 97.1.png",
+            url: "https://app.sonicpanelradio.com:8536/stream/1/",
+            callsign: "XHAP-FM",
+            frequency: "96.9",
+            format: ["latin","regional_mexican"],            
+        },
+        {
             name: "Máxima 97.7",
             logo: "stations/images-america/mexico/cd_obregon/Máxima 97.7.png",
             url: "http://www.tuasesorweb.com:8020/;",
@@ -67554,7 +67639,10 @@ var stations = {/*
         {
             name: "La Zeta 98.5",
             logo: "stations/images-america/mexico/cd_obregon/La Zeta 98.5.png",
-            url: "https://streamingcwsradio30.com:7030/stream"
+            url: "https://streamingcwsradio30.com:7030/stream",
+            callsign: "XHEB-FM",
+            frequency: "98.5",
+            format: ["pop"],
         },
         {
             name: "exa 99.3",
@@ -67563,6 +67651,14 @@ var stations = {/*
             callsign: "XHOX-FM",
             frequency: "99.3",
             format: ["pop","chr"],
+        },
+        {
+            name: "La Poderosa 100.9",
+            logo: "stations/images-america/mexico/cd_obregon/La Poderosa 100.9.png",
+            url: "https://stream.zeno.fm/czwrwhom5acvv",
+            callsign: "XHSM-FM",
+            frequency: "100.9",
+            format: ["latin","regional_mexican"],
         },
         {
             name: "La Mía 101.7",
@@ -67586,11 +67682,15 @@ var stations = {/*
             url: "https://streamingcwsradio30.com:7058/stream",
             callsign: "XHVJS-FM",
             frequency: "103.3",
+            format: ["latin","regional_mexican"],
         },
         {
-            name: "104.9 @FM",
-            logo: "stations/images-america/mexico/cd_obregon/104.9 @FM.png",
-            url: "https://stream.freepi.io/8406/live"
+            name: "Studio 104.9",
+            logo: "stations/images-america/mexico/cd_obregon/Studio 104.9.png",
+            url: "https://stream.freepi.io/8406/live",
+            callsign: "XHESO-FM",
+            frequency: "104.9",
+            format: ["pop","classic_hits"],
         },
         {
             name: "La Uni-K 105.7",
@@ -67797,6 +67897,28 @@ var stations = {/*
             url: ""
         },
     ],
+    "cuatroc": [
+        {
+            name: "Región 88.9",
+            logo: "stations/images-america/mexico/cuatroc/Región 88.9.png",
+            url: "https://streamingcwsradio30.com:7044/stream"
+        },
+        {
+            name: "La Primera 90.5",
+            logo: "stations/images-america/mexico/cuatroc/La Primera 90.5.png",
+            url: "https://stream9.mexiserver.com/8372/stream"
+        },
+        {
+            name: "Espacio 92.5",
+            logo: "stations/images-america/mexico/monclova/Espacio 107.5.png",
+            url: "https://s5.voscast.com:9755/stream"
+        },
+        {
+            name: "Coahuila Radio 102.7",
+            logo: "stations/images-america/mexico/0_general_logos/Coahuila Radio.png",
+            url: "https://cryt-stream.mx:8443/cryt-xhsoc"
+        },
+    ],
     "cuencame": [
         {
             name: "No stations in Cuencamé",
@@ -67967,195 +68089,11 @@ var stations = {/*
             format: ["latin","romantica"],
         },
     ],
-    "ebano": [
-        {
-            name: "hits 88.5",
-            logo: "stations/images-america/mexico/ebano/hits 88.5.png",
-            url: "https://mdstrm.com/audio/6737843db95cc90e1003387b/icecast.audio",
-            callsign: "XHFW-FM",
-            frequency: "88.5",
-            format: ["pop","chr"],
-        },
-        {
-            name: "Radio Cañón 89.3",
-            logo: "stations/images-america/mexico/0_general_logos/Radio Cañón.png",
-            url: "http://streaming.servicioswebmx.com:8280/stream",
-            callsign: "XHTOT-FM",
-            frequency: "89.3",
-        },
-        {
-            name: "La Ke Buena 90.1",
-            logo: "stations/images-america/mexico/ebano/La Ke Buena 90.1.png",
-            url: "https://stream.zeno.fm/alrz7sj87litv"
-        },
-        {
-            name: "La Huasteca 90.5",
-            logo: "stations/images-america/mexico/ebano/La Huasteca 90.5.png",
-            url: "https://stream.zeno.fm/l7kg7tzzq44vv",
-            callsign: "XHTI-FM",
-            frequency: "90.5",
-            format: ["latin","regional_mexican"],
-        },
-        {
-            name: "Bonita FM 91.1",
-            logo: "stations/images-america/mexico/ebano/Bonita FM 91.1.png",
-            url: "https://cast1.my-control-panel.com/proxy/bonita/stream/;stream.mp3",
-            callsign: "XHECM-FM",
-            frequency: "91.1",
-            format: ["pop","ac"],
-        },
-        {
-            name: "Fiesta Mexicana 91.7",
-            logo: "stations/images-america/mexico/ebano/Fiesta Mexicana 91.7.png",
-            url: "https://stream.zeno.fm/31xg2t7zfkhvv",
-            callsign: "XHPAV-FM",
-            frequency: "91.7",
-            format: ["latin","regional_mexican"],
-        },
-        {
-            name: "Heraldo 92.5",
-            logo: "stations/images-america/mexico/ebano/Heraldo 92.5.png",
-            url: "https://stream.zeno.fm/qjptwcknmcztv",
-            callsign: "XHRRT-FM",
-            frequency: "92.5",
-        },
-        {
-            name: "93.5 @FM",
-            logo: "stations/images-america/mexico/ebano/93.5 @FM.png",
-            url: "https://stream.zeno.fm/y57qb0p9d78uv"
-        },
-        {
-            name: "La Caliente 94.5",
-            logo: "stations/images-america/mexico/ebano/La Caliente 94.5.png",
-            url: "https://mdstrm.com/audio/6737856bf78e9e0deb1ffafe/icecast.audio",
-            callsign: "XHTPO-FM",
-            frequency: "94.5",
-            format: ["latin","regional_mexican"],
-        },
-        {
-            name: "La Lupe 94.9",
-            logo: "stations/images-america/mexico/ebano/La Lupe 94.9.png",
-            url: "https://mdstrm.com/audio/672ce9fe8cff752b2de0342d/icecast.audio",
-            callsign: "XHTW-FM",
-            frequency: "94.9",
-            format: ["latin"],
-        },
-        {
-            name: "exa 95.3",
-            logo: "stations/images-america/mexico/ebano/exa 95.3.png",
-            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHOXAAC_SC",
-            callsign: "XHOX-FM",
-            frequency: "95.3",
-            format: ["pop","chr"],
-        },
-        {
-            name: "Classic 96.1",
-            logo: "stations/images-america/mexico/ebano/Classic 96.1.png",
-            url: "https://mdstrm.com/audio/673784f2f22f160aaf4c8e8c/icecast.audio",
-            callsign: "XHON-FM",
-            frequency: "96.1",
-            format: ["pop","classic_hits"],
-        },
-        {
-            name: "La Poderosa Tampico 96.9",
-            logo: "stations/images-america/mexico/ebano/La Poderosa Tampico 96.9.png",
-            url: "https://stream.zeno.fm/jtq2slixhhmvv"
-        },
-        {
-            name: "LOS40 97.7",
-            logo: "stations/images-america/mexico/ebano/Los 40 97.7.png",
-            url: "https://stream.zeno.fm/10qjwgihzqavv"
-        },
-        {
-            name: "Romántica 98.5",
-            logo: "stations/images-america/mexico/ebano/Romántica 98.5.png",
-            url: "https://stream.zeno.fm/nmdqsf3tvpuuv",
-            callsign: "XHETO-FM",
-            frequency: "98.5",
-            format: ["latin","romantica"],
-        },
-        {
-            name: "Vida Romántica 99.3",
-            logo: "stations/images-america/mexico/ebano/Vida Romántica 99.3.png",
-            url: "https://stream.zeno.fm/621e7h6zfkhvv",
-            callsign: "XHETU-FM",
-            frequency: "99.3",
-            format: ["latin","romantica"],
-        },
-        {
-            name: "La Mejor 100.1",
-            logo: "stations/images-america/mexico/ebano/La Mejor 100.1.png",
-            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHJTAAC_SC",
-            callsign: "XHJT-FM",
-            frequency: "100.1",
-            format: ["latin","regional_mexican"],
-        },
-        {
-            name: "Oreja W 100.9",
-            logo: "stations/images-america/mexico/0_general_logos/W Radio.png",
-            url: "https://stream.zeno.fm/kz6tfzrasyxtv"
-        },
-        {
-            name: "Imagen Tamaulipas 103.1",
-            logo: "stations/images-america/mexico/ebano/Imagen Tamaulipas 103.1.png",
-            url: "http://tampico.radio.wnsol.com:8300/stream.mp3"
-        },
-        {
-            name: "La Huasteca 103.5",
-            logo: "stations/images-america/mexico/ebano/La Huasteca 103.5.png",
-            url: "https://stream.zeno.fm/0ar8u76zfkhvv",
-            callsign: "XHEOLA-FM",
-            frequency: "103.5",
-            format: ["latin","regional_mexican"],
-        },
-        {
-            name: "Radio Fórmula 103.9",
-            logo: "stations/images-america/mexico/ebano/Radio Fórmula 103.9.png",
-            url: "https://stream.radiojar.com/ympb8vef3p8uv",
-            callsign: "XHMTS-FM",
-            frequency: "103.9",
-            format: ["talk","news_talk"],
-        },
-        {
-            name: "La Reyna de las Huastecas 104.3",
-            logo: "stations/images-america/mexico/ebano/La Reyna de las Huastecas 104.3.png",
-            url: "https://streaming.ismyhost.com/listen/xhmca/radio.mp3?_=1",
-            callsign: "XHMCA-FM",
-            frequency: "104.3",
-            format: ["latin","regional_mexican"],
-        },
-        {
-            name: "boom 104.7",
-            logo: "stations/images-america/mexico/ebano/boom 104.7.png",
-            url: "https://stream.zeno.fm/mgypyrbf5ottv",
-            callsign: "XHERP-FM",
-            frequency: "104.7",
-            format: ["pop","classic_hits"],
-        },
-        {
-            name: "La Líder de Tampico 105.9",
-            logo: "stations/images-america/mexico/ebano/La Líder de Tampico 105.9.png",
-            url: "https://streaming.ismyhost.com/listen/xele/radio.mp3?_=1",
-            callsign: "XHLE-FM",
-            frequency: "105.9",
-            format: ["latin","regional_mexican"],
-        },
-    ],
-    "elnaranjo": [
-        {
-            name: "La Huasteca 90.5",
-            logo: "stations/images-america/mexico/ebano/La Huasteca 90.5.png",
-            url: "https://stream.zeno.fm/l7kg7tzzq44vv",
-            callsign: "XHTI-FM",
-            frequency: "90.5",
-            format: ["latin","regional_mexican"],
-        },
-    ],
     "el_rosario": [
         {
-            name: "No stations in El Rosario",
-            logo: "stations/images-america/mexico/0_general_logos/No stations in this area.png",
-            url: ""
+            name: "La Voz del Valle 1160",
+            logo: "stations/images-america/mexico/ensenada/La Voz del Valle 95.1.png",
+            url: "https://radios.inpi.gob.mx:8080/xeqin"
         },
     ],
     "ensenada": [
@@ -68749,9 +68687,59 @@ var stations = {/*
     ],
     "guaymas": [
         {
-            name: "No stations in Guaymas",
-            logo: "stations/images-america/mexico/0_general_logos/No stations in this area.png",
-            url: ""
+            name: "La Número Uno 88.3",
+            logo: "stations/images-america/mexico/hermosillo/La Número Uno 97.1.png",
+            url: "https://app.sonicpanelradio.com:8536/stream/1/"
+        },
+        {
+            name: "La Voz del Rio Yaqui 89.3",
+            logo: "stations/images-america/mexico/guaymas/La Voz del Rio Yaqui 89.3.png",
+            url: "https://radios.inpi.gob.mx:8080/xhcpct"
+        },
+        {
+            name: "La Que Manda 90.1",
+            logo: "stations/images-america/mexico/guaymas/La Que Manda 90.1.png",
+            url: "http://s1.vvtelecom.net:8000/rvisag"
+        },
+        {
+            name: "Pop Extremo 90.9",
+            logo: "stations/images-america/mexico/navojoa/Pop Extremo 98.1.png",
+            url: "https://www.popextremo.mx/envivo"
+        },
+        {
+            name: "Red 93.3",
+            logo: "stations/images-america/mexico/guaymas/Red 93.3.png",
+            url: "https://stream1.rcast.net/65051"
+        },
+        {
+            name: "Radio Sonora 94.7",
+            logo: "stations/images-america/mexico/0_general_logos/Radio Sonora.png",
+            url: "https://s2.mexside.net/9150/stream"
+        },
+        {
+            name: "La Patrona 99.5",
+            logo: "stations/images-america/mexico/guaymas/La Patrona 99.5.png",
+            url: "https://sp5.servidorrprivado.com/8066/stream"
+        },
+        {
+            name: "Sonora Grupera 100.5",
+            logo: "stations/images-america/mexico/navojoa/Sonora Grupera 89.7.png",
+            url: "https://www.sonoragrupera.mx/envivo"
+        },
+        {
+            name: "Amor 101.3",
+            logo: "stations/images-america/mexico/guaymas/Amor 101.3.png",
+            url: "https://stream.livesummer.com.mx/listen/xhfx/radio.mp3"
+        },
+        {
+            name: "La Rielera 102.1",
+            logo: "stations/images-america/mexico/guaymas/La Rielera 102.1.png",
+            url: "https://sp5.servidorrprivado.com/8062/stream"
+        },
+        {
+            name: "FM 105",
+            logo: "stations/images-america/mexico/guaymas/FM 105.png",
+            url: "https://as100.globalhost1.com/8016/stream"
         },
     ],
     "hermosillo": [
@@ -69056,9 +69044,9 @@ var stations = {/*
     ],
     "jesusma": [
         {
-            name: "No stations in Jesús María",
-            logo: "stations/images-america/mexico/0_general_logos/No stations in this area.png",
-            url: ""
+            name: "La Voz de los Cuatro Pueblos 750",
+            logo: "stations/images-america/mexico/jesusma/La Voz de los Cuatro Pueblos 750.png",
+            url: "https://radios.inpi.gob.mx:8080/xejmn"
         },
     ],
     "jimenez": [
@@ -69588,6 +69576,330 @@ var stations = {/*
             format: ["public_radio"],
         },
     ],
+    "monclova": [
+        {
+            name: "La Acerera 88.1",
+            logo: "stations/images-america/mexico/monclova/La Acerera 88.1.png",
+            url: "https://tv.radiohosting.online:8480/stream"
+        },
+        {
+            name: "La Primera 90.5",
+            logo: "stations/images-america/mexico/cuatroc/La Primera 90.5.png",
+            url: "https://stream9.mexiserver.com/8372/stream"
+        },
+        {
+            name: "La Santa 91.5",
+            logo: "stations/images-america/mexico/monclova/La Santa 91.5.png",
+            url: "https://stream9.mexiserver.com/8014/stream"
+        },
+        {
+            name: "Coahuila Hoy 93.1",
+            logo: "stations/images-america/mexico/monclova/Coahuila Hoy 93.1.png",
+            url: "https://cast1.my-control-panel.com/proxy/coahuilahoy2/stream"
+        },
+        {
+            name: "Coahuila Radio 93.9",
+            logo: "stations/images-america/mexico/0_general_logos/Coahuila Radio.png",
+            url: "https://cryt-stream.mx:8443/cryt-xhsoc"
+        },
+        {
+            name: "La Mejor 96.3",
+            logo: "stations/images-america/mexico/monclova/La Mejor 96.3.png",
+            url: "https://radio.nrt-environment.com/hls/lamejormva/live.m3u8"
+        },
+        {
+            name: "Super FM 99.5",
+            logo: "stations/images-america/mexico/monclova/Super FM 99.5.png",
+            url: "https://stream11.mexiserver.com:9017/stream"
+        },
+        {
+            name: "Estéreo Tiempo 100.3",
+            logo: "stations/images-america/mexico/monclova/Estéreo Tiempo 100.3.png",
+            url: "https://stream9.mexiserver.com/8246/stream"
+        },
+        {
+            name: "exa 101.1",
+            logo: "stations/images-america/mexico/monclova/exa 101.1.png",
+            url: "https://radio.nrt-environment.com/hls/exa101/live.m3u8"
+        },
+        {
+            name: "La Súper Estación 103.1",
+            logo: "stations/images-america/mexico/monclova/La Súper Estación 103.1.png",
+            url: "https://s12.myradiostream.com:19406/listen.mp3"
+        },
+        {
+            name: "La Furia del Norte 104.1",
+            logo: "stations/images-america/mexico/monclova/La Furia del Norte 104.1.png",
+            url: "https://s5.voscast.com:8979/stream"
+        },
+        {
+            name: "La Ke Buena 104.9",
+            logo: "stations/images-america/mexico/monclova/La Ke Buena 104.9.png",
+            url: "https://stream9.mexiserver.com/lakebuenamonclova/stream"
+        },
+        {
+            name: "Familiar 105.5",
+            logo: "stations/images-america/mexico/monclova/Familiar 105.5.png",
+            url: "https://stream.zeno.fm/f9a0a0fp8rhvv"
+        },
+        {
+            name: "La Caliente 107.1",
+            logo: "stations/images-america/mexico/monclova/La Caliente 107.1.png",
+            url: "https://radio.nrt-environment.com/hls/lacaliente1071/live.m3u8"
+        },
+        {
+            name: "Espacio 107.5",
+            logo: "stations/images-america/mexico/monclova/Espacio 107.5.png",
+            url: "https://s5.voscast.com:9755/stream"
+        },
+    ],
+    "monterrey": [
+        {
+            name: "globo 88.1",
+            logo: "stations/images-america/mexico/monterrey/globo 88.1.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHJMFM_SC"
+        },
+        {
+            name: "LOS40 88.5",
+            logo: "stations/images-america/mexico/monterrey/LOS40 88.5.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MTYAAC_SC"
+        },
+        {
+            name: "Radio Fórmula 89.3",
+            logo: "stations/images-america/mexico/monterrey/Radio Fórmula 89.3.png",
+            url: "https://stream.radiojar.com/332kkh84xp8uv"
+        },
+        {
+            name: "89.3 XHMON-HD2",
+            logo: "stations/images-america/mexico/monterrey/Radio Fórmula 770.png",
+            url: "http://stream.radiojar.com/9f7h8d84xp8uv"
+        },
+        {
+            name: "89.3 XHMON-HD3",
+            logo: "stations/images-america/mexico/monterrey/Radio Fórmula 1230.png",
+            url: "http://stream.radiojar.com/nk2k3a84xp8uv"
+        },
+        {
+            name: "Trión 89.3-HD4",
+            logo: "stations/images-america/mexico/0_general_logos/Trión.png",
+            url: "https://stream.radiojar.com/332kkh84xp8uv"
+        },
+        {
+            name: "Radio UANL 89.7",
+            logo: "stations/images-america/mexico/monterrey/Radio UANL 89.7.png",
+            url: "https://cast1.asurahosting.com/proxy/univers6/stream"
+        },
+        {
+            name: "La Ranchera 90.1",
+            logo: "stations/images-america/mexico/monterrey/La Ranchera 90.1.png",
+            url: "https://streamingcwsradio30.com/8236/stream"
+        },
+        {
+            name: "Radio UDEM 90.5",
+            logo: "stations/images-america/mexico/monterrey/Radio UDEM 90.5.png",
+            url: "https://c3.radioboss.fm:8161/stream"
+        },
+        {
+            name: "W Radio 90.9",
+            logo: "stations/images-america/mexico/0_general_logos/W Radio.png",
+            url: "https://streaming.servicioswebmx.com/8214/stream"
+        },
+        {
+            name: "Premier 91.7",
+            logo: "stations/images-america/mexico/monterrey/Premier 91.7.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_917_SC"
+        },
+        {
+            name: "La Mejor 92.5",
+            logo: "stations/images-america/mexico/monterrey/La Mejor 92.5.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHSROFM_SC"
+        },
+        {
+            name: "RG La Deportiva 92.9",
+            logo: "stations/images-america/mexico/monterrey/RG La Deportiva 92.9.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XERG_AM_MTY_SC"
+        },
+        {
+            name: "Banda 93.3",
+            logo: "stations/images-america/mexico/monterrey/Banda 93.3.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHQQ_FMAAC_SC"
+        },
+        {
+            name: "La Caliente 94.1",
+            logo: "stations/images-america/mexico/monterrey/La Caliente 94.1.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XET_FM_MTY_SC"
+        },
+        {
+            name: "Tec Sounds Radio 94.9",
+            logo: "stations/images-america/mexico/monterrey/Tec Sounds Radio 94.9.png",
+            url: "https://mdstrm.com/audio/66884c4a98f03fecbe37a347/live.m3u8"
+        },
+        {
+            name: "La Sabrosita 95.7",
+            logo: "stations/images-america/mexico/monterrey/La Sabrosita 95.7.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/LASABROSITA_957FM_SC"
+        },
+        {
+            name: "Dominio FM 96.5",
+            logo: "stations/images-america/mexico/monterrey/Dominio FM 96.5.png",
+            url: "https://app.sonicpanelradio.com:8410/live"
+        },
+        {
+            name: "exa 97.3",
+            logo: "stations/images-america/mexico/monterrey/exa 97.3.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHRSMTYFM_SC"
+        },
+        {
+            name: "Génesis 98.1",
+            logo: "stations/images-america/mexico/monterrey/Génesis 98.1.png",
+            url: "https://streamingcwsradio30.com/8238/stream"
+        },
+        {
+            name: "D99",
+            logo: "stations/images-america/mexico/monterrey/D99.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHJD_FM_MTY_SC"
+        },
+        {
+            name: "Heraldo Radio 99.7",
+            logo: "stations/images-america/mexico/monterrey/Heraldo Radio 99.7.png",
+            url: "https://stream.radiojar.com/951bffq8h8nwv"
+        },
+        {
+            name: "La Gran AW 101.3",
+            logo: "stations/images-america/mexico/monterrey/La Gran AW 101.3.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHAW_FM_MTY_SC"
+        },
+        {
+            name: "Opus 102.1",
+            logo: "stations/images-america/mexico/monterrey/Opus 102.1.png",
+            url: "https://s2.mexside.net:8046/stream/1/"
+        },
+        {
+            name: "Digital 102.9",
+            logo: "stations/images-america/mexico/monterrey/Digital 102.9.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/DIGITAL_1029FM_SC"
+        },
+        {
+            name: "La Ke Buena 103.7",
+            logo: "stations/images-america/mexico/monterrey/La Ke Buena 103.7.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHTKR_FM_MTY_SC"
+        },
+        {
+            name: "103.7 XHTKR-HD2",
+            logo: "stations/images-america/mexico/monterrey/La Gran AW 1280.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XEAW_AM_MTY.mp3"
+        },
+        {
+            name: "Milenio Radio 103.7-HD3",
+            logo: "stations/images-america/mexico/monterrey/Milenio Radio.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/MILENIO_RD_HD3_SC"
+        },
+        {
+            name: "KY 104.5",
+            logo: "stations/images-america/mexico/monterrey/KY 104.5.png",
+            url: "https://sg.centrocibernetico.com/audiorama-xhmf"
+        },
+        {
+            name: "La Lupe 105.3",
+            logo: "stations/images-america/mexico/monterrey/La Lupe 105.3.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHLUPE_FM_MTY_SC"
+        },
+        {
+            name: "Hits FM 106.1",
+            logo: "stations/images-america/mexico/monterrey/Hits FM 106.1.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHITS_FM_MTY_SC"
+        },
+        {
+            name: "Classic FM 106.9",
+            logo: "stations/images-america/mexico/monterrey/Classic FM 106.9.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHPJ_FM_MTY_SC"
+        },
+        {
+            name: "Imagen Radio 107.7",
+            logo: "stations/images-america/mexico/monterrey/Imagen Radio 107.7.png",
+            url: "https://monterrey.radio.wnsol.com/;stream.mp3"
+        },
+        {
+            name: "BJB Regional Mexicana 570",
+            logo: "stations/images-america/mexico/monterrey/BJB Regional Mexicana 570.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/ROMANTICA_1340AM_SC"
+        },
+        {
+            name: "Acustik Radio 630",
+            logo: "stations/images-america/mexico/monterrey/Acustik Radio 630.png",
+            url: "https://server2.sit-mexico.com:2199/proxy/acustik?mp=/stream"
+        },
+        {
+            name: "ABC Deportes 660",
+            logo: "stations/images-america/mexico/monterrey/ABC Deportes 660.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/ABC_NOTICIAS_660AM_SC"
+        },
+        {
+            name: "RG La Deportiva 690",
+            logo: "stations/images-america/mexico/monterrey/RG La Deportiva 92.9.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XERG_AM_MTY.mp3"
+        },
+        {
+            name: "Radio Fórmula 770",
+            logo: "stations/images-america/mexico/monterrey/Radio Fórmula 770.png",
+            url: "https://stream.radiojar.com/9f7h8d84xp8uv"
+        },
+        {
+            name: "Radio Recuerdo 860",
+            logo: "stations/images-america/mexico/monterrey/Radio Recuerdo 860.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XENL_AM_MTY_SC"
+        },
+        {
+            name: "La T Grande 990",
+            logo: "stations/images-america/mexico/monterrey/La T Grande 990.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XET_AM_MTY_SC"
+        },
+        {
+            name: "La Ranchera 1050",
+            logo: "stations/images-america/mexico/monterrey/La Ranchera 1050.png",
+            url: "https://streamingcwsradio30.com/8242/stream"
+        },
+        {
+            name: "Milenio Radio 1090",
+            logo: "stations/images-america/mexico/monterrey/Milenio Radio.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XEAU_AM_MTY_SC"
+        },
+        {
+            name: "Radio Esperanza 1140",
+            logo: "stations/images-america/mexico/monterrey/Radio Esperanza 1140.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ESPERANZA_1140AM_SC"
+        },
+        {
+            name: "Contacto 1190",
+            logo: "stations/images-america/mexico/monterrey/Contacto 1190.png",
+            url: "https://streamingcwsradio30.com/8240/stream"
+        },
+        {
+            name: "Radio Fórmula 1230",
+            logo: "stations/images-america/mexico/monterrey/Radio Fórmula 1230.png",
+            url: "https://stream.radiojar.com/nk2k3a84xp8uv"
+        },
+        {
+            name: "La Gran AW 1280",
+            logo: "stations/images-america/mexico/monterrey/La Gran AW 1280.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XEAW_AM_MTY_SC"
+        },
+        {
+            name: "ABC Noticias 1310",
+            logo: "stations/images-america/mexico/monterrey/ABC Noticias 1310.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/REGIONAL_MEXICANA_570AM_SC"
+        },
+        {
+            name: "Radio 13 Vallenata 1340",
+            logo: "stations/images-america/mexico/monterrey/Radio 13 Vallenata 1340.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO13_VALLENATA_1310AM_SC"
+        },
+        {
+            name: "XEH 1420",
+            logo: "stations/images-america/mexico/monterrey/XEH 1420.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XEH_AMAAC_SC"
+        },
+    ],
     "nacozari": [
         {
             name: "La Reina de la Sierra 99.1",
@@ -69999,6 +70311,80 @@ var stations = {/*
             callsign: "XHEEM-FM",
             frequency: "94.5",
             format: ["latin","regional_mexican"],
+        },
+    ],
+    "sabinas": [
+        {
+            name: "XHENR 89.1",
+            logo: "stations/images-america/mexico/sabinas/XHENR 89.1.png",
+            url: "https://stream.zeno.fm/temlrqbzt0vvv"
+        },
+        {
+            name: "Región 91.1",
+            logo: "stations/images-america/mexico/sabinas/Región 91.1.png",
+            url: "https://streamingcwsradio30.com:7183/stream"
+        },
+        {
+            name: "La Mas Buena 91.9",
+            logo: "stations/images-america/mexico/sabinas/La Mas Buena 91.9.png",
+            url: "https://sp3.servidorrprivado.com:8180/sid=1"
+        },
+        {
+            name: "Coahuila Radio 93.1",
+            logo: "stations/images-america/mexico/0_general_logos/Coahuila Radio.png",
+            url: "https://cryt-stream.mx:8443/cryt-xhsoc"
+        },
+        {
+            name: "Like FM 97.7",
+            logo: "stations/images-america/mexico/sabinas/Like FM 97.7.png",
+            url: "https://streamingcwsradio30.com:7080/;"
+        },
+        {
+            name: "La Patrona 99.7",
+            logo: "stations/images-america/mexico/sabinas/La Patrona 99.7.png",
+            url: "https://radio.nrt-environment.com/hls/station_997/live.m3u8"
+        },
+        {
+            name: "Espacio 102.3",
+            logo: "stations/images-america/mexico/monclova/Espacio 107.5.png",
+            url: "https://s5.voscast.com:9755/stream"
+        },
+        {
+            name: "VIVA FM 105.1",
+            logo: "stations/images-america/mexico/sabinas/VIVA FM 105.1.png",
+            url: "https://cast1.asurahosting.com/proxy/vivafm/stream"
+        },
+        {
+            name: "La Primera 105.9",
+            logo: "stations/images-america/mexico/sabinas/La Primera 105.9.png",
+            url: "https://streamingcwsradio30.com:7112/;"
+        },
+        {
+            name: "La Sabrosita 106.7",
+            logo: "stations/images-america/mexico/sabinas/La Sabrosita 106.7.png",
+            url: "https://cast1.asurahosting.com/proxy/sabrosita/stream"
+        },
+    ],
+    "sabinhgo": [
+        {
+            name: "Vive FM 89.5",
+            logo: "stations/images-america/mexico/sabinhgo/Vive FM 89.5.png",
+            url: "https://s2.mexside.net:8100/stream"
+        },
+        {
+            name: "Radio Sabinas 97.7",
+            logo: "stations/images-america/mexico/sabinhgo/Radio Sabinas 97.7.png",
+            url: "https://pedro.spressweb.com:8010/radio.mp3"
+        },
+        {
+            name: "100.9 XHSBH",
+            logo: "stations/images-america/mexico/monterrey/Digital 102.9.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/DIGITAL_1029FM_SC"
+        },
+        {
+            name: "Radio Sabinas 1400",
+            logo: "stations/images-america/mexico/sabinhgo/Radio Sabinas 97.7.png",
+            url: "http://pedro.spressweb.com:8010/radio.mp3"
         },
     ],
     "saltillo": [
@@ -70430,7 +70816,7 @@ var stations = {/*
         },
         {
             name: "La Huasteca 90.5",
-            logo: "stations/images-america/mexico/ebano/La Huasteca 90.5.png",
+            logo: "stations/images-america/mexico/tamazunchale/La Huasteca 90.5.png",
             url: "https://stream.zeno.fm/l7kg7tzzq44vv",
             callsign: "XHTI-FM",
             frequency: "90.5",
@@ -70512,6 +70898,195 @@ var stations = {/*
             callsign: "XHCOV-FM",
             frequency: "105.9",
             format: ["pop","classic_hits"],
+        },
+    ],
+    "tampico": [
+        {
+            name: "hits 88.5",
+            logo: "stations/images-america/mexico/tampico/hits 88.5.png",
+            url: "https://mdstrm.com/audio/6737843db95cc90e1003387b/icecast.audio",
+            callsign: "XHFW-FM",
+            frequency: "88.5",
+            format: ["pop","chr"],
+        },
+        {
+            name: "VOX 89.3",
+            logo: "stations/images-america/mexico/tampico/VOX 89.3.png",
+            url: "http://streaming.servicioswebmx.com:8280/stream",
+            callsign: "XHTOT-FM",
+            frequency: "89.3",
+            format: ["pop","ac"],
+        },
+        {
+            name: "La Ke Buena 90.1",
+            logo: "stations/images-america/mexico/tampico/La Ke Buena 90.1.png",
+            url: "https://stream.zeno.fm/alrz7sj87litv",
+            callsign: "XHMU-FM",
+            frequency: "90.1",
+            format: ["latin","regional_mexican"],
+        },
+        {
+            name: "Radio Tamaulipas 90.9",
+            logo: "stations/images-america/mexico/0_general_logos/Radio Tamaulipas.png",
+            url: "https://streaming.servicioswebmx.com:8100/stream.mp3"
+        },
+        {
+            name: "Fiesta Mexicana 91.7",
+            logo: "stations/images-america/mexico/tampico/Fiesta Mexicana 91.7.png",
+            url: "https://stream.zeno.fm/31xg2t7zfkhvv",
+            callsign: "XHPAV-FM",
+            frequency: "91.7",
+            format: ["latin","regional_mexican"],
+        },
+        {
+            name: "Heraldo 92.5",
+            logo: "stations/images-america/mexico/tampico/Heraldo 92.5.png",
+            url: "https://stream.zeno.fm/qjptwcknmcztv",
+            callsign: "XHRRT-FM",
+            frequency: "92.5",
+        },
+        {
+            name: "93.5 @FM",
+            logo: "stations/images-america/mexico/tampico/93.5 @FM.png",
+            url: "https://stream.zeno.fm/y57qb0p9d78uv",
+            callsign: "XHPP-FM",
+            frequency: "93.5",
+        },
+        {
+            name: "La Caliente 94.5",
+            logo: "stations/images-america/mexico/tampico/La Caliente 94.5.png",
+            url: "https://mdstrm.com/audio/6737856bf78e9e0deb1ffafe/icecast.audio",
+            callsign: "XHTPO-FM",
+            frequency: "94.5",
+            format: ["latin","regional_mexican"],
+        },
+        {
+            name: "La Lupe 94.9",
+            logo: "stations/images-america/mexico/tampico/La Lupe 94.9.png",
+            url: "https://mdstrm.com/audio/672ce9fe8cff752b2de0342d/icecast.audio",
+            callsign: "XHTW-FM",
+            frequency: "94.9",
+            format: ["latin"],
+        },
+        {
+            name: "exa 95.3",
+            logo: "stations/images-america/mexico/tampico/exa 95.3.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHOXAAC_SC",
+            callsign: "XHOX-FM",
+            frequency: "95.3",
+            format: ["pop","chr"],
+        },
+        {
+            name: "Classic 96.1",
+            logo: "stations/images-america/mexico/tampico/Classic 96.1.png",
+            url: "https://mdstrm.com/audio/673784f2f22f160aaf4c8e8c/icecast.audio",
+            callsign: "XHON-FM",
+            frequency: "96.1",
+            format: ["pop","classic_hits"],
+        },
+        {
+            name: "La Poderosa Tampico 96.9",
+            logo: "stations/images-america/mexico/tampico/La Poderosa Tampico 96.9.png",
+            url: "https://stream.zeno.fm/jtq2slixhhmvv"
+        },
+        {
+            name: "LOS40 97.7",
+            logo: "stations/images-america/mexico/tampico/Los 40 97.7.png",
+            url: "https://stream.zeno.fm/10qjwgihzqavv"
+        },
+        {
+            name: "Romántica 98.5",
+            logo: "stations/images-america/mexico/tampico/Romántica 98.5.png",
+            url: "https://stream.zeno.fm/nmdqsf3tvpuuv",
+            callsign: "XHETO-FM",
+            frequency: "98.5",
+            format: ["latin","romantica"],
+        },
+        {
+            name: "Vida Romántica 99.3",
+            logo: "stations/images-america/mexico/tampico/Vida Romántica 99.3.png",
+            url: "https://stream.zeno.fm/621e7h6zfkhvv",
+            callsign: "XHETU-FM",
+            frequency: "99.3",
+            format: ["latin","romantica"],
+        },
+        {
+            name: "La Mejor 100.1",
+            logo: "stations/images-america/mexico/tampico/La Mejor 100.1.png",
+            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/XHJTAAC_SC",
+            callsign: "XHJT-FM",
+            frequency: "100.1",
+            format: ["latin","regional_mexican"],
+        },
+        {
+            name: "Oreja W 100.9",
+            logo: "stations/images-america/mexico/0_general_logos/W Radio.png",
+            url: "https://stream.zeno.fm/kz6tfzrasyxtv"
+        },
+        {
+            name: "La Mexicana 101.7",
+            logo: "stations/images-america/mexico/tampico/La Mexicana 101.7.png",
+            url: "https://stream.zeno.fm/mmltw5tdl1svv"
+        },
+        {
+            name: "Oasis Vida 102.5",
+            logo: "stations/images-america/mexico/tampico/Oasis Vida 102.5.png",
+            url: "https://stream9.mexiserver.com/8198/stream"
+        },
+        {
+            name: "Imagen Tamaulipas 103.1",
+            logo: "stations/images-america/mexico/tampico/Imagen Tamaulipas 103.1.png",
+            url: "http://tampico.radio.wnsol.com:8300/stream.mp3"
+        },
+        {
+            name: "La Huasteca 103.5",
+            logo: "stations/images-america/mexico/tampico/La Huasteca 103.5.png",
+            url: "https://stream.zeno.fm/0ar8u76zfkhvv",
+            callsign: "XHEOLA-FM",
+            frequency: "103.5",
+            format: ["latin","regional_mexican"],
+        },
+        {
+            name: "Radio Fórmula 103.9",
+            logo: "stations/images-america/mexico/tampico/Radio Fórmula 103.9.png",
+            url: "https://stream.radiojar.com/ympb8vef3p8uv",
+            callsign: "XHMTS-FM",
+            frequency: "103.9",
+            format: ["talk","news_talk"],
+        },
+        {
+            name: "La Reyna de las Huastecas 104.3",
+            logo: "stations/images-america/mexico/tampico/La Reyna de las Huastecas 104.3.png",
+            url: "https://streaming.ismyhost.com/listen/xhmca/radio.mp3?_=1",
+            callsign: "XHMCA-FM",
+            frequency: "104.3",
+            format: ["latin","regional_mexican"],
+        },
+        {
+            name: "boom 104.7",
+            logo: "stations/images-america/mexico/tampico/boom 104.7.png",
+            url: "https://stream.zeno.fm/mgypyrbf5ottv",
+            callsign: "XHERP-FM",
+            frequency: "104.7",
+            format: ["pop","classic_hits"],
+        },
+        {
+            name: "Radio UAT 105.5",
+            logo: "stations/images-america/mexico/tampico/Radio UAT 105.5.png",
+            url: "https://streaming.servicioswebmx.com/8026/stream"
+        },
+        {
+            name: "La Líder de Tampico 105.9",
+            logo: "stations/images-america/mexico/tampico/La Líder de Tampico 105.9.png",
+            url: "https://streaming.ismyhost.com/listen/xele/radio.mp3?_=1",
+            callsign: "XHLE-FM",
+            frequency: "105.9",
+            format: ["latin","regional_mexican"],
+        },
+        {
+            name: "Radio Tamaulipas 630",
+            logo: "stations/images-america/mexico/0_general_logos/Radio Tamaulipas.png",
+            url: "https://streaming.servicioswebmx.com:8154/stream.mp3"
         },
     ],
     "tepic": [
@@ -70798,9 +71373,12 @@ var stations = {/*
     ],
     "urique": [
         {
-            name: "No stations in Urique",
-            logo: "stations/images-america/mexico/0_general_logos/No stations in this area.png",
-            url: ""
+            name: "La Patrona 89.9",
+            logo: "stations/images-america/mexico/0_general_logos/La Patrona.png",
+            url: "https://streamingcwsradio30.com/8132/stream",
+            callsign: "XHURI-FM",
+            frequency: "89.9",
+            format: ["latin","regional_mexican"],
         },
     ],
     "valles": [

@@ -1119,7 +1119,7 @@ var country_properties = {
         name: "Laredo/Nvo. Laredo",
         name_english: "Laredo/Nvo. Laredo",
         code: "us-tx",
-        relative_radius: 0.7
+        relative_radius: 0.85
     },
     "las_cruces": {
         name: "Las Cruces",
@@ -5084,9 +5084,9 @@ var cities = [
         "gameName": "laredo",
         "realName": "Laredo",
         "country": "laredo",
-        "x": "-18130.7",
-        "y": "84.3398",
-        "z": "64101.5"
+        "x": "-17886.79",
+        "y": "84.33984",
+        "z": "65567.27"
     },
     {
         "gameName": "las_cruces",
@@ -6905,6 +6905,12 @@ var country_properties_mexico = {
         code: "mx-chh",
         relative_radius: 0.6
     },
+    "cd_mante": {
+        name: "Ciudad Mante",
+        name_english: "Ciudad Mante",
+        code: "mx-tam",
+        relative_radius: 0.6
+    },
     "cd_obregon": {
         name: "Ciudad Obregón",
         name_english: "Ciudad Obregón",
@@ -6934,6 +6940,12 @@ var country_properties_mexico = {
         name_english: "Cosalá",
         code: "mx-sin",
         relative_radius: 0.4
+    },
+    "cuatroc": {
+        name: "Cuatro Cienegas",
+        name_english: "Cuatro Cienegas",
+        code: "mx-coa",
+        relative_radius: 0.7
     },
     "cuencame": {
         name: "Cuencamé",
@@ -6999,7 +7011,7 @@ var country_properties_mexico = {
         name: "Guadalajara",
         name_english: "Guadalajara",
         code: "mx-jls",
-        relative_radius: 0.8
+        relative_radius: 0.9
     },
     "guanacevi": {
         name: "Guanaceví",
@@ -7017,7 +7029,7 @@ var country_properties_mexico = {
         name: "Guaymas",
         name_english: "Guaymas",
         code: "mx-sin",
-        relative_radius: 0.4
+        relative_radius: 0.6
     },
     "h_nogales": {
         name: "Heróica Nogales",
@@ -7115,6 +7127,18 @@ var country_properties_mexico = {
         code: "mx-son",
         relative_radius: 0.6
     },
+    "monclova": {
+        name: "Monclova",
+        name_english: "Monclova",
+        code: "mx-coa",
+        relative_radius: 0.6
+    },
+    "monterrey": {
+        name: "Monterrey",
+        name_english: "Monterrey",
+        code: "mx-nle",
+        relative_radius: 1.0
+    },
     "nacozari": {
         name: "Nacozari",
         name_english: "Nacozari",
@@ -7187,6 +7211,18 @@ var country_properties_mexico = {
         code: "mx-slp",
         relative_radius: 0.6
     },
+    "sabinas": {
+        name: "Sabinas",
+        name_english: "Sabinas",
+        code: "mx-coa",
+        relative_radius: 0.6
+    },
+    "sabinhgo": {
+        name: "Sabinas Hidalgo",
+        name_english: "Sabinas Hidalgo",
+        code: "mx-nle",
+        relative_radius: 0.65
+    },
     "saltillo": {
         name: "Saltillo",
         name_english: "Saltillo",
@@ -7246,6 +7282,12 @@ var country_properties_mexico = {
         name_english: "Tamazunchale",
         code: "mx-slp",
         relative_radius: 0.6
+    },
+    "tampico": {
+        name: "Tampico",
+        name_english: "Tampico",
+        code: "mx-tam",
+        relative_radius: 1.0
     },
     "tepic": {
         name: "Tepic",
@@ -7348,6 +7390,9 @@ var city_properties_mexico = {
     "cd_cuauh": {
         relative_whitenoise: 0.85
     },
+    "cd_mante": {
+        relative_whitenoise: 0.85
+    },
     "cd_obregon": {
         relative_whitenoise: 0.85
     },
@@ -7362,6 +7407,9 @@ var city_properties_mexico = {
     },
     "cosala": {
         relative_whitenoise: 0.85
+    },
+    "cuatroc": {
+        relative_whitenoise: 0.95
     },
     "cuencame": {
         relative_whitenoise: 0.95
@@ -7436,6 +7484,7 @@ var city_properties_mexico = {
         relative_whitenoise: 0.85
     },
     "los_mochis": {
+        relative_radius: 1.1,
         relative_whitenoise: 0.85
     },
     "magdalenak": {
@@ -7455,6 +7504,12 @@ var city_properties_mexico = {
         relative_whitenoise: 0.85
     },
     "moctezuma": {
+        relative_whitenoise: 0.85
+    },
+    "monclova": {
+        relative_whitenoise: 0.95
+    },
+    "monterrey": {
         relative_whitenoise: 0.85
     },
     "nacozari": {
@@ -7494,6 +7549,12 @@ var city_properties_mexico = {
     "rioverde": {
         relative_whitenoise: 0.85
     },
+    "sabinas": {
+        relative_whitenoise: 0.95
+    },
+    "sabinhgo": {
+        relative_whitenoise: 0.95
+    },
     "saltillo": {
         relative_whitenoise: 0.95
     },
@@ -7519,10 +7580,17 @@ var city_properties_mexico = {
     "sonoyta": {
         relative_whitenoise: 0.85
     },
+    "spedroc": {
+        relative_radius: 0.5,
+        relative_whitenoise: 0.95
+    },
     "stamaoro": {
         relative_whitenoise: 0.85
     },
     "tamazunchale": {
+        relative_whitenoise: 0.85
+    },
+    "tampico": {
         relative_whitenoise: 0.85
     },
     "tepic": {
@@ -7739,6 +7807,14 @@ var cities_mexico = [
       "z": "67951.1"
     },
     {
+      "gameName": "cd_mante",
+      "realName": "Ciudad Mante",
+      "country": "cd_mante",
+      "x": "-13385.63",
+      "y": "100",
+      "z": "93146.31"
+    },
+    {
       "gameName": "cd_obregon",
       "realName": "Ciudad Obregón",
       "country": "cd_obregon",
@@ -7834,6 +7910,14 @@ var cities_mexico = [
     //   "y": "108.027",
     //   "z": "80503.4"
     // },
+    {
+        "gameName": "cuatroc",
+        "realName": "Cuatro Cienegas",
+        "country": "cuatroc",
+        "x": "-33126.63",
+        "y": "68",
+        "z": "67535.46"
+    },
     // {
     //   "gameName": "cuencame",
     //   "realName": "Cuencamé",
@@ -7858,14 +7942,14 @@ var cities_mexico = [
       "y": "27.0508",
       "z": "59106.5"
     },
-    {
-      "gameName": "ebano",
-      "realName": "Ébano",
-      "country": "ebano",
-      "x": "-12719.3",
-      "y": "88.1094",
-      "z": "96517.6"
-    },
+    // {
+    //   "gameName": "ebano",
+    //   "realName": "Ébano",
+    //   "country": "ebano",
+    //   "x": "-12719.3",
+    //   "y": "88.1094",
+    //   "z": "96517.6"
+    // },
     // {
     //   "gameName": "el_rosario",
     //   "realName": "El Rosario",
@@ -7882,14 +7966,14 @@ var cities_mexico = [
       "y": "182.605",
       "z": "84737.7"
     },
-    {
-      "gameName": "elnaranjo",
-      "realName": "El Naranjo",
-      "country": "elnaranjo",
-      "x": "-15972",
-      "y": "66.4219",
-      "z": "94750.5"
-    },
+    // {
+    //   "gameName": "elnaranjo",
+    //   "realName": "El Naranjo",
+    //   "country": "elnaranjo",
+    //   "x": "-15972",
+    //   "y": "66.4219",
+    //   "z": "94750.5"
+    // },
     {
       "gameName": "encar",
       "realName": "Encarnación de Díaz",
@@ -7958,9 +8042,9 @@ var cities_mexico = [
       "gameName": "guadalajara",
       "realName": "Guadalajara",
       "country": "guadalajara",
-      "x": "-41375.5",
-      "y": "208.662",
-      "z": "104074"
+      "x": "-40732.56",
+      "y": "195",
+      "z": "104415.5"
     },
     {
       "gameName": "guamuchil",
@@ -7994,14 +8078,14 @@ var cities_mexico = [
       "y": "52.6367",
       "z": "72909.2"
     },
-    // {
-    //   "gameName": "guaymas",
-    //   "realName": "Guaymas",
-    //   "country": "guaymas",
-    //   "x": "-75161.3",
-    //   "y": "57.918",
-    //   "z": "56623.3"
-    // },
+    {
+      "gameName": "guaymas",
+      "realName": "Guaymas",
+      "country": "guaymas",
+      "x": "-75161.3",
+      "y": "57.918",
+      "z": "56623.3"
+    },
     {
       "gameName": "guerrero_ne",
       "realName": "Guerrero Negro",
@@ -8074,14 +8158,14 @@ var cities_mexico = [
       "y": "124.91",
       "z": "93193.4"
     },
-    // {
-    //   "gameName": "jesusma",
-    //   "realName": "Jesús María",
-    //   "country": "jesusma",
-    //   "x": "-45786.7",
-    //   "y": "8.98438",
-    //   "z": "93429.3"
-    // },
+    {
+      "gameName": "jesusma",
+      "realName": "Jesús María",
+      "country": "jesusma",
+      "x": "-45786.7",
+      "y": "8.98438",
+      "z": "93429.3"
+    },
     {
       "gameName": "jimenez",
       "realName": "Ciudad Jiménez",
@@ -8217,6 +8301,22 @@ var cities_mexico = [
       "x": "-27109.6",
       "y": "117.059",
       "z": "92962.3"
+    },
+    {
+        "gameName": "monclova",
+        "realName": "Monclova",
+        "country": "monclova",
+        "x": "-26449",
+        "y": "56",
+        "z": "66858.89"
+    },
+    {
+      "gameName": "monterrey",
+      "realName": "Monterrey",
+      "country": "monterrey",
+      "x": "-18466.18",
+      "y": "15.89063",
+      "z": "77109.21"
     },
     {
       "gameName": "nacozari",
@@ -8363,6 +8463,22 @@ var cities_mexico = [
       "z": "98529.3"
     },
     {
+        "gameName": "sabinas",
+        "realName": "Sabinas",
+        "country": "sabinas",
+        "x": "-26117.21",
+        "y": "68",
+        "z": "62978.79"
+    },
+    {
+        "gameName": "sabinhgo",
+        "realName": "Sabinas Hidalgo",
+        "country": "sabinhgo",
+        "x": "-21319.01",
+        "y": "-71.03125",
+        "z": "69954.36"
+    },
+    {
       "gameName": "saltillo",
       "realName": "Saltillo",
       "country": "saltillo",
@@ -8458,6 +8574,14 @@ var cities_mexico = [
       "y": "95.7148",
       "z": "32482.3"
     },
+    {
+        "gameName": "spedroc",
+        "realName": "San Pedro",
+        "country": "torreon",
+        "x": "-33925.18",
+        "y": "59.72266",
+        "z": "72807.26"
+    },
     // {
     //   "gameName": "stamaoro",
     //   "realName": "Santa María del Oro",
@@ -8489,6 +8613,14 @@ var cities_mexico = [
       "x": "-15649.9",
       "y": "129.145",
       "z": "100829"
+    },
+    {
+        "gameName": "tampico",
+        "realName": "Tampico",
+        "country": "tampico",
+        "x": "-7194.797",
+        "y": "58.45313",
+        "z": "95645.83"
     },
     {
       "gameName": "tecuala",
@@ -8530,14 +8662,6 @@ var cities_mexico = [
       "y": "41.9922",
       "z": "75795.1"
     },
-    {
-      "gameName": "v_ahumada",
-      "realName": "Villa Ahumada",
-      "country": "el_paso",
-      "x": "-51593.6",
-      "y": "139.609",
-      "z": "43591.8"
-    },
     // {
     //   "gameName": "urique",
     //   "realName": "Urique",
@@ -8546,6 +8670,14 @@ var cities_mexico = [
     //   "y": "-549.055",
     //   "z": "62993.2"
     // },
+    {
+      "gameName": "v_ahumada",
+      "realName": "Villa Ahumada",
+      "country": "el_paso",
+      "x": "-51593.6",
+      "y": "139.609",
+      "z": "43591.8"
+    },
     {
       "gameName": "valles",
       "realName": "Ciudad Valles",
