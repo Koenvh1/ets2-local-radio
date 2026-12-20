@@ -1475,6 +1475,12 @@ var country_properties = {
         code: "us-ne",
         relative_radius: 0.6
     },
+    "odessa": {
+        name: "Odessa",
+        name_english: "Odessa",
+        code: "us-tx",
+        relative_radius: 0.7
+    },
     "ojinaga": {
         name: "Ojinaga",
         name_english: "Ojinaga",
@@ -1672,12 +1678,6 @@ var country_properties = {
         name_english: "Quartzsite",
         code: "us-az",
         relative_radius: 0.5
-    },
-    "quemado": {
-        name: "Quemado",
-        name_english: "Quemado",
-        code: "us-nm",
-        relative_radius: 0.6
     },
     "quincy_il": {
         name: "Quincy",
@@ -3142,9 +3142,6 @@ var city_properties = {
     "quartzsite": {
         relative_whitenoise: 0.95
     },
-    "quemado": {
-        relative_whitenoise: 0.95
-    },
     "quincy_il": {
         relative_whitenoise: 0.95
     },
@@ -3527,14 +3524,6 @@ var cities = [
         "x": "-49593.2",
         "y": "126.762",
         "z": "17534.7"
-    },
-    {
-        "gameName": "albuquerque_south",
-        "realName": "Albuquerque",
-        "country": "albuquerque",
-        "x": "-49704.4",
-        "y": "80.0663",
-        "z": "21583.7"
     },
     {
         "gameName": "alexandria_la",
@@ -4771,7 +4760,7 @@ var cities = [
     {
         "gameName": "hobbs",
         "realName": "Hobbs",
-        "country": "carlsbad_nm",
+        "country": "hobbs",
         "x": "-33734.9",
         "y": "64.0195",
         "z": "33858.8"
@@ -5099,34 +5088,10 @@ var cities = [
     {
         "gameName": "las_cruces",
         "realName": "Las Cruces",
-        "country": "el_paso",
+        "country": "las_cruces",
         "x": "-51219.6",
         "y": "100.943",
         "z": "33813.9"
-    },
-    {
-        "gameName": "las_cruces_south",
-        "realName": "Las Cruces",
-        "country": "las_cruces",
-        "x": "-52376.3",
-        "y": "71.3732",
-        "z": "35211.9"
-    },
-    {
-        "gameName": "las_cruces_south_2",
-        "realName": "Las Cruces",
-        "country": "las_cruces",
-        "x": "-50763",
-        "y": "71.9653",
-        "z": "35806.7"
-    },
-    {
-        "gameName": "las_cruces_west",
-        "realName": "Las Cruces",
-        "country": "las_cruces",
-        "x": "-53910.3",
-        "y": "67.372",
-        "z": "34933.2"
     },
     {
         "gameName": "las_vegas",
@@ -5603,7 +5568,7 @@ var cities = [
     {
         "gameName": "odessa",
         "realName": "Odessa",
-        "country": "midland_odessa",
+        "country": "odessa",
         "x": "-31048.6",
         "y": "53.2095",
         "z": "39292.8"
@@ -5881,14 +5846,6 @@ var cities = [
         "z": "22467.1"
     },
     {
-        "gameName": "quemado",
-        "realName": "Quemado",
-        "country": "quemado",
-        "x": "-57853",
-        "y": "107.368",
-        "z": "22342.4"
-    },
-    {
         "gameName": "quincy_il",
         "realName": "Quincy",
         "country": "quincy_il",
@@ -6011,7 +5968,7 @@ var cities = [
     {
         "gameName": "roswell",
         "realName": "Roswell",
-        "country": "carlsbad_nm",
+        "country": "roswell",
         "x": "-39713.4",
         "y": "106.012",
         "z": "29859.5"
@@ -6219,7 +6176,7 @@ var cities = [
     {
         "gameName": "santa_fe",
         "realName": "Santa Fe",
-        "country": "albuquerque",
+        "country": "santa_fe",
         "x": "-44752.1",
         "y": "149.02",
         "z": "16062.1"
@@ -7028,7 +6985,7 @@ var country_properties_mexico = {
     "guaymas": {
         name: "Guaymas",
         name_english: "Guaymas",
-        code: "mx-sin",
+        code: "mx-son",
         relative_radius: 0.6
     },
     "h_nogales": {
