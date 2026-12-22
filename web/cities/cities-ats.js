@@ -461,6 +461,12 @@ var country_properties = {
         code: "us-tx",
         relative_radius: 1.0
     },
+    "corsicana": {
+        name: "Corsicana",
+        name_english: "Corsicana",
+        code: "us-tx",
+        relative_radius: 1.0
+    },
     "cotulla": {
         name: "Cotulla",
         name_english: "Cotulla",
@@ -497,12 +503,6 @@ var country_properties = {
         code: "us-tx",
         relative_radius: 1
     },
-    "dallas_fort_worth": {
-        name: "Dallas/Fort Worth",
-        name_english: "Dallas/Fort Worth",
-        code: "us-tx",
-        relative_radius: 1.0
-    },
     "davenport": {
         name: "Davenport",
         name_english: "Davenport",
@@ -522,8 +522,8 @@ var country_properties = {
         relative_radius: 0.5
     },
     "del_rio": {
-        name: "Del Rio/Cd. Acuña",
-        name_english: "Del Rio/Cd. Acuña",
+        name: "Del Rio",
+        name_english: "Del Rio",
         code: "us-tx",
         relative_radius: 0.6
     },
@@ -612,8 +612,8 @@ var country_properties = {
         relative_radius: 0.6
     },
     "el_paso": {
-        name: "El Paso/Cd. Juárez",
-        name_english: "El Paso/Cd. Juárez",
+        name: "El Paso",
+        name_english: "El Paso",
         code: "us-tx",
         relative_radius: 0.9
     },
@@ -760,6 +760,12 @@ var country_properties = {
         name_english: "Gallup",
         code: "us-nm",
         relative_radius: 0.8
+    },
+    "galveston": {
+        name: "Galveston",
+        name_english: "Galveston",
+        code: "us-tx",
+        relative_radius: 1.0
     },
     "garden_city": {
         name: "Garden City",
@@ -994,6 +1000,12 @@ var country_properties = {
         name_english: "Joplin",
         code: "us-mo",
         relative_radius: 0.7
+    },
+    "junction": {
+        name: "Junction",
+        name_english: "Junction",
+        code: "us-tx",
+        relative_radius: 0.4
     },
     "junction_city": {
         name: "Junction City",
@@ -1854,8 +1866,8 @@ var country_properties = {
         relative_radius: 0.9
     },
     "san_diego": {
-        name: "San Diego/Tijuana",
-        name_english: "San Diego/Tijuana",
+        name: "San Diego",
+        name_english: "San Diego",
         code: "us-ca",
         relative_radius: 0.7
     },
@@ -2080,6 +2092,12 @@ var country_properties = {
         name_english: "Susanville",
         code: "us-ca",
         relative_radius: 0.5
+    },
+    "sweetwater": {
+        name: "Sweetwater",
+        name_english: "Sweetwater",
+        code: "us-tx",
+        relative_radius: 0.8
     },
     "tacoma": {
         name: "Tacoma",
@@ -2557,9 +2575,6 @@ var city_properties = {
     },
     "dallas": {
         relative_whitenoise: 1
-    },
-    "dallas_fort_worth": {
-        relative_whitenoise: 0.95
     },
     "davenport": {
         relative_whitenoise: 0.95
@@ -3728,7 +3743,7 @@ var cities = [
     {
         "gameName": "big_spring",
         "realName": "Big Spring",
-        "country": "midland_odessa",
+        "country": "big_spring",
         "x": "-24748.8",
         "y": "49.028",
         "z": "37294.7"
@@ -4136,7 +4151,7 @@ var cities = [
     {
         "gameName": "corsicana",
         "realName": "Corsicana",
-        "country": "dallas_fort_worth",
+        "country": "corsicana",
         "x": "-2120.1",
         "y": "26.756",
         "z": "38715.8"
@@ -4184,7 +4199,7 @@ var cities = [
     {
         "gameName": "dalhart",
         "realName": "Dalhart",
-        "country": "amarillo",
+        "country": "dalhart",
         "x": "-30010.5",
         "y": "101.156",
         "z": "15794.6"
@@ -4196,14 +4211,6 @@ var cities = [
         "x": "-3002.5586",
         "y": "59.035156",
         "z": "34006.793"
-    },
-    {
-        "gameName": "dallas_fort_worth",
-        "realName": "Dallas/Fort Worth",
-        "country": "dallas_fort_worth",
-        "x": "-5002.56",
-        "y": "109.035",
-        "z": "34026.8"
     },
     {
         "gameName": "davenport",
@@ -4351,7 +4358,7 @@ var cities = [
     },
     {
         "gameName": "el_paso",
-        "realName": "El Paso/Cd. Juárez",
+        "realName": "El Paso",
         "country": "el_paso",
         "x": "-49615.9",
         "y": "158.879",
@@ -4550,14 +4557,6 @@ var cities = [
         "z": "29395.8"
     },
     {
-        "gameName": "gainesville_tx",
-        "realName": "Gainesville",
-        "country": "dallas_fort_worth",
-        "x": "-4900.64",
-        "y": "16.8422",
-        "z": "29395.8"
-    },
-    {
         "gameName": "gallup",
         "realName": "Gallup",
         "country": "gallup",
@@ -4568,7 +4567,7 @@ var cities = [
     {
         "gameName": "galveston",
         "realName": "Galveston",
-        "country": "houston",
+        "country": "galveston",
         "x": "6388.7",
         "y": "54.2969",
         "z": "54871.6"
@@ -4904,7 +4903,7 @@ var cities = [
     {
         "gameName": "junction",
         "realName": "Junction",
-        "country": "kerrville",
+        "country": "junction",
         "x": "-18677.4",
         "y": "109",
         "z": "48348.2"
@@ -5272,7 +5271,7 @@ var cities = [
     {
         "gameName": "marfa",
         "realName": "Marfa",
-        "country": "van_horn",
+        "country": "marfa",
         "x": "-38922.9",
         "y": "53.9985",
         "z": "47888.4"
@@ -6118,16 +6117,8 @@ var cities = [
         "z": "54107.3"
     },
     {
-        "gameName": "san_antonio_asuma",
-        "realName": "San Antonio",
-        "country": "san_antonio",
-        "x": "-14236.6",
-        "y": "10.562",
-        "z": "58524.7"
-    },
-    {
         "gameName": "san_diego",
-        "realName": "San Diego/Tijuana",
+        "realName": "San Diego",
         "country": "san_diego",
         "x": "-98862.2",
         "y": "90.8438",
@@ -6440,7 +6431,7 @@ var cities = [
     {
         "gameName": "sweetwater",
         "realName": "Sweetwater",
-        "country": "abilene",
+        "country": "sweetwater",
         "x": "-20670.4",
         "y": "45.9296",
         "z": "36687.1"
@@ -6856,9 +6847,21 @@ var country_properties_mexico = {
         code: "mx-dur",
         relative_radius: 0.6
     },
+    "cd_acuña": {
+        name: "Ciudad Acuña",
+        name_english: "Ciudad Acuña",
+        code: "mx-coa",
+        relative_radius: 0.6
+    },
     "cd_cuauh": {
         name: "Cuauhtémoc",
         name_english: "Cuauhtémoc",
+        code: "mx-chh",
+        relative_radius: 0.6
+    },
+    "cd_juárez": {
+        name: "Ciudad Juárez",
+        name_english: "Ciudad Juárez",
         code: "mx-chh",
         relative_radius: 0.6
     },
@@ -7060,6 +7063,12 @@ var country_properties_mexico = {
         code: "mx-dur",
         relative_radius: 0.4
     },
+    "matamoros": {
+        name: "Matamoros",
+        name_english: "Matamoros",
+        code: "mx-tam",
+        relative_radius: 0.6
+    },
     "matehuala": {
         name: "Matehuala",
         name_english: "Matehuala",
@@ -7114,6 +7123,12 @@ var country_properties_mexico = {
         code: "mx-chh",
         relative_radius: 0.6
     },
+    "nvo_laredo": {
+        name: "Nuevo Laredo",
+        name_english: "Nuevo Laredo",
+        code: "mx-tam",
+        relative_radius: 0.6
+    },
     "nvo_vallarta": {
         name: "Nuevo Vallarta",
         name_english: "Nuevo Vallarta",
@@ -7138,6 +7153,12 @@ var country_properties_mexico = {
         code: "mx-coa",
         relative_radius: 0.6
     },
+    "piedras_negras": {
+        name: "Piedras Negras",
+        name_english: "Piedras Negras",
+        code: "mx-coa",
+        relative_radius: 0.6
+    },
     "puerto_pena": {
         name: "Puerto Peñasco",
         name_english: "Puerto Peñasco",
@@ -7154,6 +7175,12 @@ var country_properties_mexico = {
         name: "Real de Catorce",
         name_english: "Real de Catorce",
         code: "mx-slp",
+        relative_radius: 0.6
+    },
+    "reynosa": {
+        name: "Reynosa",
+        name_english: "Reynosa",
+        code: "mx-tam",
         relative_radius: 0.6
     },
     "riogrande": {
@@ -7252,6 +7279,12 @@ var country_properties_mexico = {
         code: "mx-nay",
         relative_radius: 0.6
     },
+    "tijuana": {
+        name: "Tijuana",
+        name_english: "Tijuana",
+        code: "mx-bcs",
+        relative_radius: 0.6
+    },
     "tlalte": {
         name: "Tlaltenango",
         name_english: "Tlaltenango",
@@ -7344,7 +7377,13 @@ var city_properties_mexico = {
     "canelas": {
         relative_whitenoise: 0.85
     },
+    "cd_acuña": {
+        relative_whitenoise: 0.85
+    },
     "cd_cuauh": {
+        relative_whitenoise: 0.85
+    },
+    "cd_juárez": {
         relative_whitenoise: 0.85
     },
     "cd_mante": {
@@ -7451,6 +7490,9 @@ var city_properties_mexico = {
     "mapimi": {
         relative_whitenoise: 0.85
     },
+    "matamoros": {
+        relative_whitenoise: 0.85
+    },
     "matehuala": {
         relative_whitenoise: 0.85
     },
@@ -7479,6 +7521,9 @@ var city_properties_mexico = {
     "nvo_casas": {
         relative_whitenoise: 0.85
     },
+    "nvo_laredo": {
+        relative_whitenoise: 0.85
+    },
     "nvo_vallarta": {
         relative_whitenoise: 0.85
     },
@@ -7491,6 +7536,9 @@ var city_properties_mexico = {
     "parras": {
         relative_whitenoise: 0.95
     },
+    "piedras_negras": {
+        relative_whitenoise: 0.85
+    },
     "puerto_pena": {
         relative_whitenoise: 0.85
     },
@@ -7498,6 +7546,9 @@ var city_properties_mexico = {
         relative_whitenoise: 0.85
     },
     "rcatorce": {
+        relative_whitenoise: 0.85
+    },
+    "reynosa": {
         relative_whitenoise: 0.85
     },
     "riogrande": {
@@ -7551,6 +7602,9 @@ var city_properties_mexico = {
         relative_whitenoise: 0.85
     },
     "tepic": {
+        relative_whitenoise: 0.85
+    },
+    "tijuana": {
         relative_whitenoise: 0.85
     },
     "tlalte": {
@@ -7731,6 +7785,14 @@ var cities_mexico = [
       "y": "65.8984",
       "z": "80756.9"
     },
+    {
+      "gameName": "cd_acuña",
+      "realName": "Ciudad Acuña",
+      "country": "cd_acuña",
+      "x": "-25870",
+      "y": "60.4535",
+      "z": "54884.3"
+    },
     // {
     //   "gameName": "canelas",
     //   "realName": "Canelas",
@@ -7762,6 +7824,14 @@ var cities_mexico = [
       "x": "-85605.8",
       "y": "52.168",
       "z": "67951.1"
+    },
+    {
+      "gameName": "cd_juárez",
+      "realName": "Ciudad Juárez",
+      "country": "cd_juárez",
+      "x": "-52133.5",
+      "y": "208.994",
+      "z": "40363.8"
     },
     {
       "gameName": "cd_mante",
@@ -8220,6 +8290,14 @@ var cities_mexico = [
     //   "z": "73071.1"
     // },
     {
+      "gameName": "matamoros",
+      "realName": "Matamoros",
+      "country": "matamoros",
+      "x": "-7428.55",
+      "y": "30.2953",
+      "z": "75792.2"
+    },
+    {
       "gameName": "matehuala",
       "realName": "Matehuala",
       "country": "matehuala",
@@ -8308,6 +8386,14 @@ var cities_mexico = [
       "z": "44735.5"
     },
     {
+      "gameName": "nvo_laredo",
+      "realName": "Nuevo Laredo",
+      "country": "nvo_laredo",
+      "x": "-19849.3",
+      "y": "65.9697",
+      "z": "66162.1"
+    },
+    {
       "gameName": "nvo_vallarta",
       "realName": "Nuevo Vallarta",
       "country": "nvo_vallarta",
@@ -8346,6 +8432,14 @@ var cities_mexico = [
       "x": "-31525.8",
       "y": "50",
       "z": "78100.5"
+    },
+    {
+      "gameName": "piedras_negras",
+      "realName": "Piedras Negras",
+      "country": "piedras_negras",
+      "x": "-24913",
+      "y": "68",
+      "z": "58186.4"
     },
     {
       "gameName": "pinos",
@@ -8394,6 +8488,14 @@ var cities_mexico = [
       "x": "-26670.7",
       "y": "56.8164",
       "z": "74430"
+    },
+    {
+      "gameName": "reynosa",
+      "realName": "Reynosa",
+      "country": "reynosa",
+      "x": "-13392.1",
+      "y": "73.8932",
+      "z": "73663.1"
     },
     // {
     //   "gameName": "rcatorce",
@@ -8597,11 +8699,11 @@ var cities_mexico = [
     },
     {
       "gameName": "tijuana",
-      "realName": "San Diego/Tijuana",
-      "country": "san_diego",
-      "x": "-99184.2",
-      "y": "49.7773",
-      "z": "27196.8"
+      "realName": "Tijuana",
+      "country": "tijuana",
+      "x": "-97822.7",
+      "y": "108.911",
+      "z": "26809.4"
     },
     {
       "gameName": "tlalte",
@@ -8618,22 +8720,6 @@ var cities_mexico = [
       "x": "-36404.1",
       "y": "41.9922",
       "z": "75795.1"
-    },
-    // {
-    //   "gameName": "urique",
-    //   "realName": "Urique",
-    //   "country": "urique",
-    //   "x": "-62632.4",
-    //   "y": "-549.055",
-    //   "z": "62993.2"
-    // },
-    {
-      "gameName": "v_ahumada",
-      "realName": "Villa Ahumada",
-      "country": "el_paso",
-      "x": "-51593.6",
-      "y": "139.609",
-      "z": "43591.8"
     },
     {
       "gameName": "valles",
