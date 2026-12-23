@@ -215,6 +215,12 @@ var country_properties = {
         code: "us-ok",
         relative_radius: 0.5
     },
+    "boron": {
+        name: "Boron",
+        name_english: "Boron",
+        code: "us-ca",
+        relative_radius: 0.7
+    },
     "bozeman": {
         name: "Bozeman",
         name_english: "Bozeman",
@@ -605,6 +611,12 @@ var country_properties = {
         code: "us-il",
         relative_radius: 0.6
     },
+    "el_centro": {
+        name: "El Centro",
+        name_english: "El Centro",
+        code: "us-ca",
+        relative_radius: 1
+    },
     "el_dorado": {
         name: "El Dorado",
         name_english: "El Dorado",
@@ -898,6 +910,12 @@ var country_properties = {
         name_english: "Helena",
         code: "us-mt",
         relative_radius: 1.0
+    },
+    "hillcrest": {
+        name: "Hillcrest",
+        name_english: "Hillcrest",
+        code: "us-ca",
+        relative_radius: 0.6
     },
     "hobbs": {
         name: "Hobbs",
@@ -1571,6 +1589,12 @@ var country_properties = {
         code: "us-tx",
         relative_radius: 0.5
     },
+    "palm_springs": {
+        name: "Palm Springs",
+        name_english: "Palm Springs",
+        code: "us-ca",
+        relative_radius: 0.5
+    },
     "paris": {
         name: "Paris",
         name_english: "Paris",
@@ -1719,6 +1743,12 @@ var country_properties = {
         name: "Rawlins",
         name_english: "Rawlins",
         code: "us-wy",
+        relative_radius: 0.6
+    },
+    "redbluff": {
+        name: "Red Bluff",
+        name_english: "Red Bluff",
+        code: "us-ca",
         relative_radius: 0.6
     },
     "redding": {
@@ -1877,6 +1907,12 @@ var country_properties = {
         code: "us-ca",
         relative_radius: 1.1
     },
+    "san_jose": {
+        name: "San Jose",
+        name_english: "San Jose",
+        code: "us-ca",
+        relative_radius: 1.1
+    },
     "san_simon": {
         name: "San Simon",
         name_english: "San Simon",
@@ -1888,6 +1924,12 @@ var country_properties = {
         name_english: "Sandpoint",
         code: "us-id",
         relative_radius: 0.8
+    },
+    "santa_cruz": {
+        name: "Santa Cruz",
+        name_english: "Santa Cruz",
+        code: "us-ca",
+        relative_radius: 1
     },
     "santa_fe": {
         name: "Santa Fe",
@@ -2627,6 +2669,9 @@ var city_properties = {
     "effingham": {
         relative_whitenoise: 0.95
     },
+    "el_centro": {
+        relative_whitenoise: 1
+    },
     "el_dorado": {
         relative_whitenoise: 0.95
     },
@@ -3257,6 +3302,9 @@ var city_properties = {
     "sandpoint": {
         relative_whitenoise: 0.85
     },
+    "santa_cruz": {
+        relative_whitenoise: 1
+    },
     "santa_fe": {
         relative_radius: 0.6,
         relative_whitenoise: 0.95
@@ -3629,14 +3677,6 @@ var cities = [
         "z": "12704.5"
     },
     {
-        "gameName": "barstow_east",
-        "realName": "Barstow",
-        "country": "barstow",
-        "x": "-92359",
-        "y": "20.9942",
-        "z": "11976.2"
-    },
-    {
         "gameName": "barstow_west",
         "realName": "Barstow",
         "country": "barstow",
@@ -3807,7 +3847,7 @@ var cities = [
     {
         "gameName": "boron",
         "realName": "Boron",
-        "country": "mojave",
+        "country": "boron",
         "x": "-97727.2",
         "y": "76.3406",
         "z": "10188.1"
@@ -3831,7 +3871,7 @@ var cities = [
     {
         "gameName": "brawley",
         "realName": "Brawley",
-        "country": "mexicali",
+        "country": "brawley",
         "x": "-92227.9",
         "y": "60.2773",
         "z": "23840.7"
@@ -4349,6 +4389,14 @@ var cities = [
         "z": "-1750.39"
     },
     {
+        "gameName": "el_centro",
+        "realName": "El Centro",
+        "country": "el_centro",
+        "x": "-91602.45",
+        "y": "20",
+        "z": "24338.324"
+    },
+    {
         "gameName": "el_dorado",
         "realName": "El Dorado",
         "country": "el_dorado",
@@ -4387,14 +4435,6 @@ var cities = [
         "x": "-81817",
         "y": "172.629",
         "z": "-10079.4"
-    },
-    {
-        "gameName": "embarcadero_ca",
-        "realName": "Embarcadero",
-        "country": "san_francisco",
-        "x": "-114385",
-        "y": "21.1194",
-        "z": "-15787.5"
     },
     {
         "gameName": "emporia",
@@ -4751,7 +4791,7 @@ var cities = [
     {
         "gameName": "hillcrest",
         "realName": "Hillcrest",
-        "country": "redding",
+        "country": "hillcrest",
         "x": "-106360",
         "y": "84.146",
         "z": "-26962.8"
@@ -4803,14 +4843,6 @@ var cities = [
         "x": "1132.03",
         "y": "70",
         "z": "45913.7"
-    },
-    {
-        "gameName": "huron",
-        "realName": "Huron",
-        "country": "fresno",
-        "x": "-108146",
-        "y": "67.2344",
-        "z": "1737.38"
     },
     {
         "gameName": "huron_sd",
@@ -5191,7 +5223,7 @@ var cities = [
     {
         "gameName": "ltahoe",
         "realName": "South Lake Tahoe",
-        "country": "reno",
+        "country": "ltahoe",
         "x": "-105692",
         "y": "695.078",
         "z": "-10812.2"
@@ -5211,14 +5243,6 @@ var cities = [
         "x": "-90423.7",
         "y": "122.505",
         "z": "14670.1"
-    },
-    {
-        "gameName": "ludlow_west",
-        "realName": "Ludlow",
-        "country": "ludlow",
-        "x": "-92712.4",
-        "y": "122.505",
-        "z": "13970.1"
     },
     {
         "gameName": "lufkin",
@@ -5671,7 +5695,7 @@ var cities = [
     {
         "gameName": "palm_springs",
         "realName": "Palm Springs",
-        "country": "indio",
+        "country": "palm_springs",
         "x": "-96082.8",
         "y": "4.40258",
         "z": "17375.5"
@@ -5887,7 +5911,7 @@ var cities = [
     {
         "gameName": "redbluff",
         "realName": "Red Bluff",
-        "country": "redding",
+        "country": "redbluff",
         "x": "-112992",
         "y": "153.224",
         "z": "-20492.6"
@@ -6023,7 +6047,7 @@ var cities = [
     {
         "gameName": "sacramento_colusa",
         "realName": "Colusa",
-        "country": "sacramento",
+        "country": "sacramento_colusa",
         "x": "-112214",
         "y": "21.4015",
         "z": "-17201.1"
@@ -6035,22 +6059,6 @@ var cities = [
         "x": "-112214",
         "y": "21.4015",
         "z": "-17201.1"
-    },
-    {
-        "gameName": "sacramento_i80",
-        "realName": "Sacramento",
-        "country": "sacramento",
-        "x": "-109545",
-        "y": "286.367",
-        "z": "-18580.3"
-    },
-    {
-        "gameName": "sacramento_south",
-        "realName": "Sacramento",
-        "country": "sacramento",
-        "x": "-109814",
-        "y": "73.9271",
-        "z": "-11257.7"
     },
     {
         "gameName": "salida",
@@ -6135,7 +6143,7 @@ var cities = [
     {
         "gameName": "san_jose",
         "realName": "San Jose",
-        "country": "san_francisco",
+        "country": "san_jose",
         "x": "-113764",
         "y": "16.4431",
         "z": "-6003.07"
@@ -6155,6 +6163,14 @@ var cities = [
         "x": "-76528.2",
         "y": "36.0636",
         "z": "-63044.7"
+    },
+    {
+        "gameName": "santa_cruz",
+        "realName": "Santa Cruz",
+        "country": "santa_cruz",
+        "x": "-115071.266",
+        "y": "1.921875",
+        "z": "-3624.6406"
     },
     {
         "gameName": "santa_fe",
@@ -6495,7 +6511,7 @@ var cities = [
     {
         "gameName": "truckee",
         "realName": "Truckee",
-        "country": "reno",
+        "country": "truckee",
         "x": "-105818",
         "y": "490.608",
         "z": "-17000.3"
