@@ -618,8 +618,8 @@ var country_properties = {
         relative_radius: 0.5
     },
     "eagle_pass": {
-        name: "Eagle Pass/Piedras Negras",
-        name_english: "Eagle Pass/Piedras Negras",
+        name: "Eagle Pass",
+        name_english: "Eagle Pass",
         code: "us-tx",
         relative_radius: 0.6
     },
@@ -4524,7 +4524,7 @@ var cities = [
     },
     {
         "gameName": "eagle_pass",
-        "realName": "Eagle Pass/Piedras Negras",
+        "realName": "Eagle Pass",
         "country": "eagle_pass",
         "x": "-22270.2",
         "y": "58.2648",
