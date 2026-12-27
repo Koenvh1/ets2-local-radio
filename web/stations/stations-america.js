@@ -33074,7 +33074,7 @@ var stations = {
             url: "http://84.32.44.251/index.php?u=https://lmn.streamguys1.com/krgtfm-icy?key=4c77380708b876af96bab85bedf72b796fdca78b4ccf21d31f681a4a34b03afe",
             callsign: "KRGT-FM",
             frequency: "99.3",
-            format: ["pop","chr"],
+            format: ["latin","spanish_chr"],
             tower: "-86030.196;0;7793.734",
             relative_whitenoise: 1.0,
             radius: 0.94183606,
@@ -33103,7 +33103,7 @@ var stations = {
         {
             name: "Detox Radio 99.7-HD2",
             logo: "stations/images-america/las_vegas/Detox Radio 99.7-HD2.png",
-            url: "https://centova87.shoutcastservices.com/proxy/deoxradio/stream",
+            url: "https://2radio.shoutcastservices.com/proxy/detoxapp/stream",
             callsign: "KHYZ-HD",
             frequency: "99.7",
             format: ["dance_electronic","dance"],
