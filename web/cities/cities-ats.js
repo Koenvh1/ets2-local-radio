@@ -12950,7 +12950,7 @@ var city_properties_canada = {
         relative_whitenoise: 0.95
     },
     "gitanyow": {
-        relative_whitenoise: 1
+        relative_whitenoise: 0.95
     },
     "golden": {
         relative_whitenoise: 0.95
@@ -12977,7 +12977,7 @@ var city_properties_canada = {
         relative_whitenoise: 0.95
     },
     "hazelton": {
-        relative_whitenoise: 1
+        relative_whitenoise: 0.95
     },
     "hearst": {
         relative_whitenoise: 0.95
@@ -13179,7 +13179,7 @@ var city_properties_canada = {
         relative_whitenoise: 0.9
     },
     "terrace": {
-        relative_whitenoise: 1
+        relative_whitenoise: 0.95
     },
     "thunderbay": {
         relative_whitenoise: 0.95
@@ -13523,6 +13523,14 @@ var cities_canada = [
         "z": "-74955.3"
     },
     {
+        "gameName": "gitanyow",
+        "realName": "Gitanyow",
+        "country": "gitanyow",
+        "x": "-106230.4",
+        "y": "50.35938",
+        "z": "-115941.7"
+    },
+    {
         "gameName": "golden",
         "realName": "Golden",
         "country": "golden",
@@ -13585,6 +13593,14 @@ var cities_canada = [
         "x": "-54986.72",
         "y": "100",
         "z": "-131289"
+    },
+    {
+        "gameName": "hazelton",
+        "realName": "Hazelton",
+        "country": "hazelton",
+        "x": "-103973.9",
+        "y": "69.8125",
+        "z": "-114218.3"
     },
     {
         "gameName": "hearst",
@@ -13947,6 +13963,14 @@ var cities_canada = [
         "z": "-99375.6"
     },
     {
+        "gameName": "princerupert",
+        "realName": "Prince Ruper",
+        "country": "princerupert",
+        "x": "-114110",
+        "y": "50",
+        "z": "-110289.5"
+    },
+    {
         "gameName": "princeton",
         "realName": "Princeton",
         "country": "princeton",
@@ -14067,6 +14091,14 @@ var cities_canada = [
         "z": "-78990.2"
     },
     {
+        "gameName": "stewart",
+        "realName": "Stewart",
+        "country": "stewart",
+        "x": "-109157.9",
+        "y": "53.5",
+        "z": "-118819.5"
+    },
+    {
         "gameName": "stjohns",
         "realName": "St. John's",
         "country": "stjohns",
@@ -14089,6 +14121,14 @@ var cities_canada = [
         "x": "-42865.4",
         "y": "50",
         "z": "-66245.86"
+    },
+    {
+        "gameName": "terrace",
+        "realName": "Terrace",
+        "country": "terrace",
+        "x": "-109193.9",
+        "y": "48.39063",
+        "z": "-109909.8"
     },
     {
         "gameName": "thunderbay",
