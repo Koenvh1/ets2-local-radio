@@ -2274,12 +2274,12 @@ var stations = {
             name: "Raadio Duo",
             logo: "stations/images-europe/estonia/Raadio Duo.png",
             url: "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/radioduo.aac"
-        },
+        },/*
         {
             name: "Duo Christmas",
             logo: "stations/images-europe/estonia/Duo Christmas.png",
             url: "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/christmas.aac"
-        },
+        },*/
         {
             name: "Duo Country",
             logo: "stations/images-europe/estonia/Duo Country.png",
@@ -2299,12 +2299,12 @@ var stations = {
             name: "Duo Party",
             logo: "stations/images-europe/estonia/Duo Party.png",
             url: "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/duodance.aac"
-        },/*
+        },
         {
             name: "Duo Softmix",
             logo: "stations/images-europe/estonia/Duo Softmix.png",
             url: "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/DS_softmix.aac"
-        },*/
+        },
         {
             name: "Радио Эхо",
             logo: "stations/images-europe/estonia/Радио Эхо.png",
@@ -5704,12 +5704,12 @@ var stations = {
             name: "BOB FM",
             logo: "stations/images-europe/ireland/BOB FM.png",
             url: "https://bobfm-seanashmore.radioca.st/stream"
-        },
+        },/*
         {
             name: "Christmas FM",
             logo: "stations/images-europe/ireland/Christmas FM.png",
             url: "https://christmasfm.cdnstream1.com/2547_128.mp3"
-        },
+        },*/
         {
             name: "Classic Hits Radio",
             logo: "stations/images-europe/ireland/Classic Hits.png",
@@ -5799,12 +5799,12 @@ var stations = {
             name: "Raidió Rí-Rá",
             logo: "stations/images-europe/ireland/Raidió Rí-Rá.png",
             url: "https://uksoutha.streaming.broadcast.radio/ri-ra"
-        },/*
+        },
         {
             name: "Rewind",
             logo: "stations/images-europe/ireland/Rewind.png",
             url: "https://christmasfm.cdnstream1.com/2551_128.mp3"
-        },*/
+        },
         {
             name: "SPIN K-Pop",
             logo: "stations/images-europe/ireland/SPIN K-Pop.png",
@@ -7984,7 +7984,7 @@ var stations = {
         },
         {
             name: "Sky Radio",
-            logo: "stations/images-europe/netherlands/Sky Radio_christmas.png",
+            logo: "stations/images-europe/netherlands/Sky Radio.png",
             url: "http://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIOAAC_SC",
         },
         {
@@ -9562,12 +9562,12 @@ var stations = {
             name: "Disco 54",
             logo: "stations/images-europe/sweden/Disco 54.png",
             url: "https://wr15-ice.stream.khz.se/wr15_mp3"
-        },
+        },/*
         {
             name: "Julkanalen",
             logo: "stations/images-europe/sweden/Julkanalen.png",
             url: "http://fm05-ice.stream.khz.se/fm05_mp3"
-        },
+        },*/
         {
             name: "Gamla Favoriter",
             logo: "stations/images-europe/sweden/Gamla Favoriter.png",
@@ -9637,12 +9637,12 @@ var stations = {
             name: "Sonic Radio",
             logo: "stations/images-europe/sweden/Sonic Radio.png",
             url: "https://wr10-ice.stream.khz.se/wr10_mp3"
-        },/*
+        },
         {
             name: "Star FM",
             logo: "stations/images-europe/sweden/Star FM.png",
             url: "http://fm05-ice.stream.khz.se/fm05_mp3"
-        },*/
+        },
         {
             name: "Svenska Favoriter",
             logo: "stations/images-europe/sweden/Svenska Favoriter.png",
