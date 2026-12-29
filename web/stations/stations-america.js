@@ -39,12 +39,12 @@ var stations = {
             name: "North Pole Radio",
             logo: "stations/images-america/1_christmas/North Pole Radio.png",
             url: "https://stream.revma.ihrhls.com/zc6734/hls.m3u8"
-        },
+        },/*
         {
             name: "Radio Santa",
             logo: "stations/images-america/1_christmas/Radio Santa.png",
             url: "https://streaming.live365.com/a53827"
-        },
+        },*/
         {
             name: "Stations for Grinches follow...",
             logo: "stations/images-america/1_christmas/Grinch.png",
@@ -64774,7 +64774,7 @@ var stations = {
         {
             name: "K-LOVE 88.9",
             logo: "stations/images-america/0_general_logos/K-LOVE.png",
-            url: "https://icecast.streammyflr.org/FLRstream",
+            url: "https://maestro.emfcdn.com/stream_for/k-love/web/aac",
             callsign: "KGLV-FM",
             frequency: "88.9",
             format: ["religious","christian_ac"],
