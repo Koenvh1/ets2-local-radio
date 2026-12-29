@@ -4,6 +4,16 @@
         <name>SharpDX.Desktop</name>
     </assembly>
     <members>
+        <member name="T:SharpDX.Collections.EqualityComparer">
+            <summary>
+            Provides <see cref="T:System.Collections.Generic.IEqualityComparer`1"/> for default value types.
+            </summary>
+        </member>
+        <member name="F:SharpDX.Collections.EqualityComparer.DefaultIntPtr">
+            <summary>
+            A default <see cref="T:System.Collections.Generic.IEqualityComparer`1"/> for <see cref="T:System.IntPtr"/>.
+            </summary>
+        </member>
         <member name="T:SharpDX.Diagnostics.VSGraphicsDebugger">
             <summary>
             Helper class to allow programmatic capturing of graphics information that can be loaded later in Visual Studio.
@@ -154,7 +164,10 @@
         </member>
         <member name="M:SharpDX.MessageFilterHook.#ctor(System.IntPtr)">
             <summary>
-            Initializes a new instance of the <see cref="!:Win32.MessageFilterHook" /> class.
+            Initializes a new instance of the <see cref="T:SharpDX.MessageFilterHook" /> class.
+            <summary>
+            Initializes a new instance of the <see cref="T:SharpDX.MessageFilterHook" /> class.
+            </summary>
             </summary>
             <param name="hwnd">The HWND.</param>
         </member>
@@ -171,27 +184,6 @@
             </summary>
             <param name="hwnd">The handle of the window.</param>
             <param name="messageFilter">The message filter.</param>
-        </member>
-        <member name="T:SharpDX.Desktop.Properties.Resources">
-            <summary>
-              A strongly-typed resource class, for looking up localized strings, etc.
-            </summary>
-        </member>
-        <member name="P:SharpDX.Desktop.Properties.Resources.ResourceManager">
-            <summary>
-              Returns the cached ResourceManager instance used by this class.
-            </summary>
-        </member>
-        <member name="P:SharpDX.Desktop.Properties.Resources.Culture">
-            <summary>
-              Overrides the current thread's CurrentUICulture property for all
-              resource lookups using this strongly typed resource class.
-            </summary>
-        </member>
-        <member name="P:SharpDX.Desktop.Properties.Resources.logo">
-            <summary>
-              Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
-            </summary>
         </member>
         <member name="T:SharpDX.Windows.RenderControl">
             <summary>
