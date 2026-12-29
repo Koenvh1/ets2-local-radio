@@ -62,7 +62,8 @@ function receiveCommand(data) {
         conn.send(JSON.stringify({
             type: "url",
             url: g_current_url,
-            country: g_current_country
+            country: g_current_country,
+            stationIndex: g_current_station_index
         }));
         conn.send(JSON.stringify({
             type: "volume",
@@ -71,7 +72,7 @@ function receiveCommand(data) {
         connectedPeerID = response.id;
     }
     if(response.type == "station"){
-        setRadioStation(response.url, response.country, response.volume);
+        setRadioStation(response.url, response.country, response.volume, response.stationIndex);
     }
     if(response.type == "favourite"){
         setFavouriteStation(response.country, response.name);
@@ -83,6 +84,7 @@ function receiveCommand(data) {
     if(response.type == "url"){
         g_current_url = response.url;
         g_current_country = response.country;
+        g_current_station_index = resolveStationIndex(response.country, response.url, response.stationIndex);
         refreshStations();
         togglePlayVisual(true);
     }

@@ -16,6 +16,8 @@ var g_favourites = {};
 var g_current_country = null;
 //current url for the radio:
 var g_current_url = "";
+//index for the current station
+var g_current_station_index = -1;
 //volume for radio:
 var g_volume = 1;
 //nearest country:
@@ -145,7 +147,7 @@ function processCommand(data) {
                             return e.name;
                         }).indexOf(g_favourites[chosen_country]);
                         if(index < 0) index = 0;
-                        if(g_current_url == stations[chosen_country][index]["url"]){
+                        if(g_current_station_index === index){
                             var new_country = null;
                             var new_country_next = false;
                             for(var key in g_countries){
@@ -170,7 +172,7 @@ function processCommand(data) {
                             }).indexOf(g_favourites[chosen_country]);
                         }
                         if(index < 0) index = 0;
-                        setRadioStation(stations[chosen_country][index]["url"], chosen_country, g_countries[chosen_country]["whitenoise"]);
+                        setRadioStation(stations[chosen_country][index]["url"], chosen_country, g_countries[chosen_country]["whitenoise"], index);
                     }
                 }
             }
@@ -307,9 +309,7 @@ function refresh(data) {
                     }
                     if (!controlRemote) {
                         //If remote player, don't set radio station
-                        setRadioStation(stations[country_best_reception][index]["url"], country_best_reception, available_countries[country_best_reception]["whitenoise"]);
-                    } else {
-                        g_current_url = stations[country_best_reception][index]["url"];
+                        setRadioStation(stations[country_best_reception][index]["url"], country_best_reception, available_countries[country_best_reception]["whitenoise"], index);
                     }
                     refreshStations();
                 });
@@ -336,15 +336,30 @@ function refresh(data) {
     }
 };
 
-function setRadioStation(url, country, volume) {
+function resolveStationIndex(country, url, stationIndex) {
+    var entries = typeof stations !== "undefined" && stations[country];
+    if (!Array.isArray(entries)) return -1;
+
+    if (typeof stationIndex === "number" && entries[stationIndex] && entries[stationIndex].url === url) {
+        return stationIndex;
+    }
+    // Older remote clients send only the URL and the region.
+    return entries.findIndex(function (station) {
+        return station.url === url;
+    });
+}
+
+function setRadioStation(url, country, volume, stationIndex) {
     //Set current listening country for when crossing the border
     g_current_url = url;
+    g_current_station_index = resolveStationIndex(country, url, stationIndex);
 
     if(conn != null && conn.open && !controlRemote){
         conn.send(JSON.stringify({
             type: "url",
             url: url,
-            country: country
+            country: country,
+            stationIndex: g_current_station_index
         }));
     }
     g_current_country = country;
@@ -353,7 +368,8 @@ function setRadioStation(url, country, volume) {
             type: "station",
             url: url,
             country: country,
-            volume: volume
+            volume: volume,
+            stationIndex: g_current_station_index
         }));
     } else {
         g_whitenoise = false;
@@ -411,13 +427,12 @@ function setRadioStation(url, country, volume) {
     document.getElementById('player').play();
     document.getElementById('whitenoise').play();
 
-    var index = stations[g_current_country].map(function (e) {
-        return e.url;
-    }).indexOf(g_current_url);
-
-    $.get(g_api + "/station/" + encodeURIComponent(stations[country][index].name) + "/" +
-        calculateReception(g_countries[country].whitenoise) + "/?" +
-        getFullLogoUrl(stations[country][index].logo));
+    var index = g_current_station_index;
+    if (index !== -1) {
+        $.get(g_api + "/station/" + encodeURIComponent(stations[country][index].name) + "/" +
+            calculateReception(g_countries[country].whitenoise) + "/?" +
+            getFullLogoUrl(stations[country][index].logo));
+    }
 }
 
 function setWhitenoise(volume) {
@@ -476,9 +491,7 @@ function setFavouriteStation(country, name) {
 
 function setCurrentAsFavourite() {
     if(g_current_country != null) {
-        var index = stations[g_current_country].map(function (e) {
-            return e.url;
-        }).indexOf(g_current_url);
+        var index = g_current_station_index;
         if(index != -1) {
             setFavouriteStation(g_current_country, stations[g_current_country][index].name);
         }
@@ -534,7 +547,7 @@ function nextStation(amount) {
         if(!g_stations.length == 0) {
             var index = -1;
             for (var i = 0; i < g_stations.length; i++) {
-                if (g_stations[i]["url"] == g_current_url && g_stations[i]["country"] == g_current_country) {
+                if (g_stations[i]["stationIndex"] === g_current_station_index && g_stations[i]["country"] == g_current_country) {
                     index = i;
                     break;
                 }
@@ -546,7 +559,7 @@ function nextStation(amount) {
             while (index >= g_stations.length) {
                 index = index - g_stations.length;
             }
-            setRadioStation(g_stations[index]["url"], g_stations[index]["country"], g_stations[index]["volume"]);
+            setRadioStation(g_stations[index]["url"], g_stations[index]["country"], g_stations[index]["volume"], g_stations[index]["stationIndex"]);
         }
     } catch (ex) {
         console.log(ex);
@@ -622,7 +635,8 @@ function refreshStations() {
             available_stations.push({
                 url: stations[key][j]['url'],
                 country: key,
-                volume: volume
+                volume: volume,
+                stationIndex: j
             });
 
             //Check whether the station distance can reached here:
@@ -641,9 +655,9 @@ function refreshStations() {
 
                 content +=
                     '<div class="col-lg-2 col-md-3 col-sm-4 col-xs-6">' +
-                    '<div class="thumbnail ' + ((g_current_url == stations[key][j]['url'] && g_current_country == key) ? "thumbnail-selected" : "") + '" href="#" onclick="setRadioStation(\'' + stations[key][j]['url'] + '\',' +
+                    '<div class="thumbnail ' + ((g_current_station_index === j && g_current_country == key) ? "thumbnail-selected" : "") + '" href="#" onclick="setRadioStation(\'' + stations[key][j]['url'] + '\',' +
                     ' \'' + key + '\',' +
-                    ' \'' + volume + '\'); document.getElementById(\'player\').play(); event.preventDefault();">' +
+                    ' \'' + volume + '\', ' + j + '); document.getElementById(\'player\').play(); event.preventDefault();">' +
                     '<div class="frame text-center"><div class="station-image-container"><img src="' + getFullLogoUrl(stations[key][j]['logo']) + '"></div><br>' +
                     '<h3 class="station-title overflow">' + stations[key][j]['name'] + '</h3>' +
                     '<span class="overflow station-subtitle">' + (typeof country_properties[key].name !== "undefined" ? country_properties[key].name : key.toUpperCase()) +
@@ -659,9 +673,9 @@ function refreshStations() {
         }
     }
     $("#stationsList").html(content);
-    var index = stations[g_current_country].map(function (e) {
-        return e.url;
-    }).indexOf(g_current_url);
+    g_stations = available_stations;
+    var index = g_current_station_index;
+    if (index === -1 || !stations[g_current_country] || !stations[g_current_country][index]) return;
 
     $(".current-station").html(stations[g_current_country][index].name);
     $(".current-station-image").attr("src", getFullLogoUrl(stations[g_current_country][index].logo));
@@ -672,7 +686,6 @@ function refreshStations() {
     } else {
         $(".music-controller-favourite > button").css("color", "#ffffff");
     }
-    g_stations = available_stations;
 }
 
 function refreshLanguage() {
