@@ -3836,7 +3836,7 @@ var stations = {
         {
             name: "Family Radio 91.3",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KFRB-FM",
             frequency: "91.3",
             format: ["religious","christian_radio"],
@@ -5101,7 +5101,7 @@ var stations = {
         {
             name: "Family Radio 89.7",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KTXB-FM",
             frequency: "89.7",
             format: ["religious","christian_radio"],
@@ -8267,7 +8267,7 @@ var stations = {
         {
             name: "Family Radio 88.9",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KFRD-FM",
             frequency: "88.9",
             format: ["religious","christian_radio"],
@@ -8870,7 +8870,7 @@ var stations = {
         {
             name: "K-Bull 98.1",
             logo: "stations/images-america/carson_city/K-BULL 98.1.png",
-            url: "https://playerservices.streamtheworld.com/api/livestream-redirect/KBULFMAAC_SC",
+            url: "http://84.32.44.251/index.php?u=https://playerservices.streamtheworld.com/api/livestream-redirect/KBULFMAAC_SC",
             callsign: "KBUL-FM",
             frequency: "98.1",
             format: ["country","country_mix"],
@@ -8997,7 +8997,7 @@ var stations = {
         {
             name: "Family Radio 91.7",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KDUW-FM",
             frequency: "91.7",
             format: ["religious","christian_radio"],
@@ -16847,7 +16847,7 @@ var stations = {
         {
             name: "Family Radio 91.3",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KDFR-FM",
             frequency: "91.3",
             format: ["religious","christian_radio"],
@@ -29053,7 +29053,7 @@ var stations = {
         {
             name: "Family Radio 91.9",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "WJCH-FM",
             frequency: "91.9",
             format: ["religious","christian_radio"],
@@ -29809,7 +29809,7 @@ var stations = {
             url: "https://live.amperwave.net/manifest/townsquare-kzhrfmaac-ibc3",
             callsign: "KZHR-FM",
             frequency: "92.5",
-            format: ["pop","adult_hits"],
+            format: ["latin","spanish_adult_hits"],
             tower: "-86514.529;0;-49934.955",
             radius: 1.45172081,
             coverage: {"local":[0.57526476,0.55828489,0.54214491,0.50423977,0.46530284,0.41912574,0.29102505,0.25725512,0.31091272,0.36390122,0.25374594,0.19426076,0.1850882,0.18500536,0.18493393,0.18488404,0.19183588,0.26276832,0.39921968,0.47902948,0.49656365,0.53359317,0.56013596,0.58467143,0.60409806,0.61113178,0.61200247,0.60471233,0.599533,0.59850273,0.59119433,0.58176808],"distant":[0.74460563,0.72246486,0.71069973,0.6675248,0.62792435,0.57059175,0.43387573,0.40293832,0.4589665,0.51684048,0.39793408,0.31806852,0.30754351,0.30259201,0.30634388,0.30525251,0.30572725,0.38725114,0.55066492,0.63969911,0.66549894,0.6988552,0.72698278,0.7614162,0.77951269,0.78947535,0.78452048,0.78227214,0.77924933,0.77389968,0.76382777,0.75396016],"fringe":[0.95525408,0.93226824,0.91198513,0.86338872,0.81855354,0.74842264,0.62580497,0.58448908,0.62559664,0.68606894,0.57749187,0.50542886,0.4906033,0.49087229,0.49534204,0.49088379,0.49043279,0.56324645,0.72821252,0.82659997,0.86007731,0.9033309,0.94005054,0.96956834,0.99099696,1.0,0.99852306,0.99040136,0.98668627,0.98465294,0.97256133,0.9661315]}
@@ -29820,7 +29820,7 @@ var stations = {
             url: "https://cast10.plugstreaming.com/stream/familiapasco/",
             callsign: "K230BW",
             frequency: "93.9",
-            format: ["religious","ccm"],
+            format: ["religious","spanish_religious"],
             tower: "-90824.065;0;-52590.060",
             radius: 0.51292587,
             coverage: {"local":[0.31721786,0.31934087,0.32151093,0.32371897,0.32737811,0.33172173,0.33318087,0.33755893,0.3424857,0.34086589,0.33063964,0.31334432,0.27072989,0.2388967,0.19910934,0.15779242,0.10289508,0.07660321,0.073007,0.09270269,0.11231017,0.12291923,0.1375821,0.16243824,0.18961412,0.22300012,0.25720392,0.28338776,0.28786555,0.29795773,0.30757801,0.31381464],"distant":[0.55872378,0.56726511,0.56784835,0.56813822,0.57188789,0.57344752,0.57649445,0.58226286,0.59006032,0.58974874,0.57356483,0.54473387,0.47705065,0.4107993,0.34126568,0.28379996,0.22588912,0.17967129,0.16984956,0.17763103,0.19902147,0.21573915,0.23598047,0.28356359,0.33634168,0.40140396,0.46190906,0.50006143,0.51145396,0.52492518,0.53796234,0.55122634],"fringe":[0.95198861,0.95980679,0.95253459,0.96813563,0.97085752,0.97500545,0.98582475,0.99366698,1.0,0.99892681,0.96785503,0.91016009,0.80607402,0.70941035,0.59160726,0.49999652,0.40992386,0.31981388,0.30812791,0.32087214,0.34804489,0.39347945,0.44043596,0.51027714,0.58201165,0.66713419,0.76332486,0.84746485,0.86815307,0.88909927,0.91822894,0.94109263]}
@@ -31087,7 +31087,7 @@ var stations = {
         {
             name: "Family Radio 89.1",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "K206DU",
             frequency: "89.1",
             format: ["religious","christian_radio"],
@@ -31628,7 +31628,7 @@ var stations = {
         {
             name: "Family Radio 98.3",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "W252AQ",
             frequency: "98.3",
             format: ["religious","christian_radio"],
@@ -33235,7 +33235,7 @@ var stations = {
             coverage: {"local":[0.59114814,0.59908224,0.58813653,0.57969901,0.58710974,0.58604468,0.58029634,0.56636475,0.56353999,0.58689048,0.60809206,0.61124628,0.61903983,0.62130406,0.61731635,0.60320202,0.58461911,0.50081087,0.4624664,0.44076456,0.47604388,0.48521515,0.49552625,0.51386143,0.54439183,0.55443698,0.56267679,0.57474615,0.57922424,0.57922719,0.57899631,0.58857344],"distant":[0.76629536,0.76675949,0.75915441,0.75495246,0.75304502,0.75713305,0.75191285,0.7341338,0.73108462,0.75448739,0.78351516,0.79307027,0.7913728,0.79885559,0.79127884,0.7788408,0.75645805,0.65273512,0.60727647,0.5910272,0.61721763,0.63711813,0.64649496,0.6646919,0.70682038,0.7216862,0.73406019,0.73851845,0.75017329,0.75063885,0.750333,0.75985646],"fringe":[0.96690279,0.97111612,0.96385141,0.95195697,0.95925726,0.95837529,0.9528097,0.93903275,0.9363216,0.95587373,0.9885662,0.99637819,0.99451428,1.0,0.9922485,0.9797818,0.95346846,0.8377775,0.79149188,0.77135478,0.79923344,0.82127069,0.83084236,0.86065744,0.90760976,0.9227317,0.93892204,0.94161345,0.95106331,0.95324146,0.95883419,0.96286148]}
         },
         {
-            name: "X107.9 102.7-HD2",
+            name: "102.7 KCYE-HD2",
             logo: "stations/images-america/las_vegas/X107.9.png",
             url: "http://84.32.44.251/index.php?u=https://playerservices.streamtheworld.com/api/livestream-redirect/KVGSFMAAC_SC",
             callsign: "KCYE-HD",
@@ -34983,7 +34983,7 @@ var stations = {
         {
             name: "Family Radio 89.5",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KJVH-FM",
             frequency: "89.5",
             format: ["religious","christian_radio"],
@@ -38585,7 +38585,7 @@ var stations = {
         {
             name: "Family Radio 90.7",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "K214BO",
             frequency: "90.7",
             format: ["religious","christian_radio"],
@@ -44298,7 +44298,7 @@ var stations = {
         {
             name: "Family Radio 920",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KYFR-AM",
             frequency: "920",
             format: ["religious","christian_radio"],
@@ -52312,7 +52312,7 @@ var stations = {
         {
             name: "Family Radio 88.1",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KEBR-FM",
             frequency: "88.1",
             format: ["religious","christian_radio"],
@@ -55811,7 +55811,7 @@ var stations = {
         {
             name: "Family Radio 910",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KECR-AM",
             frequency: "910",
             format: ["religious","christian_radio"],
@@ -56407,7 +56407,7 @@ var stations = {
         {
             name: "Family Radio 610",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KEAR-AM",
             frequency: "610",
             format: ["religious","christian_radio"],
@@ -60533,7 +60533,7 @@ var stations = {
         {
             name: "Family Radio 91.9",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "KXFR-FM",
             frequency: "91.9",
             format: ["religious","christian_radio"],
@@ -69903,7 +69903,7 @@ var stations = {
             url: "https://cast10.plugstreaming.com/stream/familiayakima/stream",
             callsign: "K229AD",
             frequency: "93.7",
-            format: ["religious","ccm"],
+            format: ["religious","spanish_religious"],
             tower: "-94210.988;0;-55018.961",
             radius: 0.75620757,
             coverage: {"local":[0.2816437,0.22713509,0.18842375,0.17126123,0.1566625,0.15346835,0.16400975,0.18000616,0.19181642,0.18957869,0.19560194,0.23268808,0.28066269,0.32137691,0.35115374,0.37023527,0.38044321,0.38280173,0.38419854,0.37981705,0.37026639,0.36659425,0.361416,0.3584547,0.34769773,0.32247631,0.29863541,0.30557173,0.32470911,0.33483035,0.33300041,0.31984636],"distant":[0.49834516,0.40952718,0.34860146,0.30540063,0.28181144,0.27397014,0.29620636,0.32776726,0.34540816,0.34611245,0.34770082,0.40664829,0.47884696,0.53752617,0.6047276,0.64473336,0.66034959,0.66900202,0.67017162,0.664358,0.66024388,0.64644942,0.63378915,0.62692382,0.60717014,0.57291766,0.52650874,0.53649892,0.57403472,0.59038766,0.58982604,0.55949029],"fringe":[0.79647622,0.68525789,0.59615069,0.52205872,0.47911439,0.47206476,0.49799428,0.53804177,0.56530938,0.55892216,0.57706791,0.67486859,0.78022443,0.86110083,0.92819185,0.96380181,0.98792321,1.0,0.99914561,0.99401474,0.98554628,0.9755473,0.95880649,0.94351915,0.92164913,0.87922753,0.82028373,0.83507199,0.88588713,0.90543863,0.90404131,0.86279234]}
@@ -70046,7 +70046,7 @@ var stations = {
             url: "http://cast10.plugstreaming.com/stream/familiayakima/stream",
             callsign: "KDYK-AM",
             frequency: "1020",
-            format: ["latin","regional_mexican"],
+            format: ["religious","spanish_religious"],
             tower: "-94324.26;0;-55391.327",
             radius: 1.63570797,
             coverage: {"local":[0.24678592,0.22155189,0.19718126,0.16918437,0.13658245,0.10754687,0.08578535,0.08303667,0.06751584,0.06248874,0.07085492,0.10275385,0.15577189,0.19776295,0.22693598,0.2478139,0.26825722,0.28723117,0.30001385,0.30741612,0.31096131,0.31544299,0.31898696,0.31736388,0.3135359,0.31089487,0.30891437,0.30689896,0.29732489,0.29120428,0.28039534,0.2623055],"distant":[0.45369384,0.41305287,0.36659549,0.3160403,0.25647469,0.20654149,0.1793389,0.17377041,0.17328581,0.17496939,0.19148769,0.23470985,0.29857797,0.35716642,0.4074561,0.45205156,0.48568389,0.5146729,0.54260585,0.55446191,0.56503172,0.5699918,0.57196863,0.57118016,0.56867086,0.56306572,0.55900132,0.55572517,0.54671268,0.53243167,0.51049449,0.48272072],"fringe":[0.7481181,0.68362826,0.60730104,0.52445697,0.42962344,0.33959876,0.29464581,0.29337434,0.29739825,0.29540771,0.32338531,0.39622513,0.49622208,0.59272966,0.67506938,0.74433346,0.82703226,0.91705135,0.97935188,1.0,0.95333194,0.93318365,0.93608271,0.93825755,0.93754092,0.93385149,0.92503367,0.91459121,0.89848256,0.87516582,0.8460699,0.80485539]}
@@ -79873,7 +79873,7 @@ var stations = {
         {
             name: "Family Radio 89.5",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "WBFR-FM",
             frequency: "89.5",
             format: ["religious","christian_radio"],
@@ -81527,7 +81527,7 @@ var stations = {
         {
             name: "Family Radio 89.3",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             frequency: "89.3",
             format: ["religious","christian_radio"]
         },
@@ -86958,7 +86958,7 @@ var stations = {
         {
             name: "Family Radio 88.1",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "WEFR-FM",
             frequency: "88.1",
             format: ["religious","christian_radio"],
@@ -92678,7 +92678,7 @@ var stations = {
         },
         {
             name: "92.3 KSSK",
-            logo: "stations/images-america/c2c/honolulu_hi/92.3 KSSK.png",
+            logo: "stations/images-america/c2c/kilua_kona_hi/92.3 KSSK.png",
             url: "https://stream.revma.ihrhls.com/zc829/hls.m3u8",
             callsign: "KSSK-FM",
             frequency: "92.3",
@@ -94953,7 +94953,7 @@ var stations = {
         {
             name: "Family Radio 88.7",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "WJFR-FM",
             frequency: "88.7",
             format: ["religious","christian_radio"],
@@ -100814,7 +100814,7 @@ var stations = {
             url: "https://cast10.plugstreaming.com/stream/fammiami/stream",
             callsign: "WOIR-AM",
             frequency: "1430",
-            format: ["latin"],
+            format: ["religious","spanish_religious"],
             tower: "80448.485;0;69937.413"
         },
     ],
@@ -102837,7 +102837,7 @@ var stations = {
         {
             name: "Family Radio 93.7",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "WFRW-FM",
             frequency: "93.7",
             format: ["religious","christian_radio"],
@@ -103554,7 +103554,7 @@ var stations = {
         {
             name: "Family Radio 92.7",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "WFME-FM",
             frequency: "92.7",
             format: ["religious","christian_radio"],
@@ -105185,7 +105185,7 @@ var stations = {
         {
             name: "Family Radio 1190",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "WAMT-AM",
             frequency: "1190",
             format: ["religious","christian_radio"],
@@ -106405,7 +106405,7 @@ var stations = {
         {
             name: "Family Radio 950",
             logo: "stations/images-america/0_general_logos/Family Radio.png",
-            url: "https://ais-sa3.cdnstream1.com/2638_64.aac",
+            url: "https://ais-sa3.cdnstream1.com/2635_128.mp3",
             callsign: "WKDN-AM",
             frequency: "950",
             format: ["religious","christian_radio"],
