@@ -2511,7 +2511,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 102.3",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/K272EM",
             callsign: "K272EM",
             frequency: "102.3",
@@ -5676,7 +5676,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 93.7",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/KURT",
             callsign: "KURT-FM",
             frequency: "93.7",
@@ -16335,7 +16335,7 @@ var stations = {
         },
         {
             name: "101.9 KXWA-HD3",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/10580/KXWA",
             callsign: "KXWA-HD",
             frequency: "101.9",
@@ -22747,7 +22747,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 89.7-HD3",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/KAWA",
             callsign: "KAWA-HD",
             frequency: "89.7",
@@ -25943,7 +25943,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 91.3",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/K217GB",
             callsign: "K217GB",
             frequency: "91.3",
@@ -35015,7 +35015,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 94.9",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/K235CU",
             callsign: "K235CU",
             frequency: "94.9",
@@ -44815,7 +44815,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 91.5",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/K218EA",
             callsign: "K218EA",
             frequency: "91.5",
@@ -48072,7 +48072,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 96.3",
-            logo: "stations/images-america/portland/Worship 24/7 96.3.png",
+            logo: "stations/images-america/portland/Worship 24-7 96.3.png",
             url: "https://hmg-live-a.edge.audiocdn.com/10578_64.aac",
             callsign: "KKWA-FM",
             frequency: "96.3",
@@ -59942,7 +59942,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 95.9",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/K240DE",
             callsign: "K240DE",
             frequency: "95.9",
@@ -60937,7 +60937,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 95.7",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/K239CL",
             callsign: "K239CL",
             frequency: "95.7",
@@ -64112,7 +64112,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 104.9",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/10579_64.aac",
             callsign: "KTDD-FM",
             frequency: "104.9",
@@ -87507,7 +87507,7 @@ var stations = {
         },
         {
             name: "Worship 24/7 100.1",
-            logo: "stations/images-america/0_general_logos/Worship 24/7.png",
+            logo: "stations/images-america/0_general_logos/Worship 24-7.png",
             url: "https://hmg-live-a.edge.audiocdn.com/W261CW",
             callsign: "W261CW",
             frequency: "100.1",
