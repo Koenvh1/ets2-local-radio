@@ -3234,11 +3234,6 @@ var stations = {
             url: "https://icecast.radiobremen.de/rb/bremennext/live/mp3/128/stream.mp3"
         },
         {
-            name: "COSMO",
-            logo: "stations/images-europe/germany/COSMO.png",
-            url: "https://dispatcher.rndfnk.com/wdr/cosmo/live/mp3/128/stream.mp3"
-        },
-        {
             name: "ENERGY Bremen",
             logo: "stations/images-europe/germany/Energy.png",
             url: "https://stream.ffn.de/energybremen/mp3-192/livestream.mp3"
@@ -3274,11 +3269,6 @@ var stations = {
             name: "SWR1 BW",
             logo: "stations/images-europe/germany-swr/SWR1.png",
             url: "https://dispatcher.rndfnk.com/swr/swr1/bw/mp3/128/stream.mp3"
-        },
-        {
-            name: "SWR4 BW",
-            logo: "stations/images-europe/germany-swr/SWR4.png",
-            url: "https://dispatcher.rndfnk.com/swr/swr4/bw/mp3/128/stream.mp3"
         },
         {
             name: "antenne 1",
@@ -3629,11 +3619,6 @@ var stations = {
             url: "http://mdr-284320-0.cast.mdr.de/mdr/284320/0/mp3/high/stream.mp3"
         },
         {
-            name: "MDR Schlagerwelt",
-            logo: "stations/images-europe/germany-mdr/MDR Schlagerwelt.png",
-            url: "http://mdr-990801-0.cast.mdr.de/mdr/990801/0/mp3/high/stream.mp3"
-        },
-        {
             name: "Sputnik",
             logo: "stations/images-europe/germany-mdr/MDR Sputnik.png",
             url: "http://mdr-284330-0.cast.mdr.de/mdr/284330/0/mp3/high/stream.mp3"
@@ -3740,16 +3725,6 @@ var stations = {
             url: "https://icecast.ndr.de/ndr/ndrkultur/live/mp3/128/stream.mp3"
         },
         {
-            name: "NDR Blue",
-            logo: "stations/images-europe/germany-ndr/NDR Blue.png",
-            url: "https://icecast.ndr.de/ndr/ndrblue/live/mp3/128/stream.mp3"
-        },
-        {
-            name: "NDR Schlager",
-            logo: "stations/images-europe/germany-ndr/NDR Schlager.png",
-            url: "https://icecast.ndr.de/ndr/ndrschlager/live/mp3/128/stream.mp3"
-        },
-        {
             name: "NDR 2",
             logo: "stations/images-europe/germany-ndr/NDR 2.png",
             url: "https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3"
@@ -3829,7 +3804,7 @@ var stations = {
     ],
     "germany-rbb": [
         {
-            name: "COSMO",
+            name: "COSMO", // ceases in Berlin in March 2027
             logo: "stations/images-europe/germany/COSMO.png",
             url: "https://dispatcher.rndfnk.com/wdr/cosmo/live/mp3/128/stream.mp3"
         },
@@ -3964,11 +3939,6 @@ var stations = {
             name: "SWR1 Rheinland-Pfalz",
             logo: "stations/images-europe/germany-swr/SWR1.png",
             url: "https://dispatcher.rndfnk.com/swr/swr1/rp/mp3/128/stream.mp3"
-        },
-        {
-            name: "SWR4 Rheinland-Pfalz",
-            logo: "stations/images-europe/germany-swr/SWR4.png",
-            url: "https://dispatcher.rndfnk.com/swr/swr4/rp/mp3/128/stream.mp3"
         },
         {
             name: "bigFM",
@@ -4149,6 +4119,11 @@ var stations = {
             url: "https://liveradio.swr.de/sw282p3/swr3/play.mp3"
         },
         {
+            name: "SWR4",
+            logo: "stations/images-europe/germany-swr/SWR4.png",
+            url: "https://dispatcher.rndfnk.com/swr/swr4/bw/mp3/128/stream.mp3"
+        },
+        {
             name: "SWR Aktuell",
             logo: "stations/images-europe/germany-swr/SWR Aktuell.png",
             url: "https://liveradio.swr.de/sw282p3/swraktuell/play.mp3"
@@ -4248,7 +4223,7 @@ var stations = {
             url: "http://wdr-1live-live.icecast.wdr.de/wdr/1live/live/mp3/128/stream.mp3"
         },
         {
-            name: "1LIVE DIGGI",
+            name: "1LIVE DIGGI", // rebrands to 1LIVE LOUNGE on 1.04.2027
             logo: "stations/images-europe/germany-wdr/1LIVE DIGGI.png",
             url: "https://wdr-1live-diggi.icecast.wdr.de/wdr/1live/diggi/mp3/128/stream.mp3"
         },
@@ -4263,7 +4238,7 @@ var stations = {
             url: "https://stream.bigfm.de/nrw/aac-128/homepage/"
         },
         {
-            name: "COSMO",
+            name: "COSMO", // rebrands to 1LIVE STREET on 1.04.2027
             logo: "stations/images-europe/germany-wdr/COSMO.png",
             url: "https://dispatcher.rndfnk.com/wdr/cosmo/live/mp3/128/stream.mp3"
         },
@@ -7321,6 +7296,28 @@ var stations = {
             url: "https://media-ssl.musicradio.com/RivieraRadio"
         },
     ],
+    "mongolia": [
+        {
+            name: "Монголын Радио",
+            logo: "stations/images-europe/mongolia/Монголын Радио.png",
+            url: "https://live.mnb.mn/hls/radio1.stream.m3u8"
+        },/*
+        {
+            name: "Best FM",
+            logo: "stations/images-europe/mongolia/Best FM.png",
+            url: "http://103.48.116.109:9000/;stream.mp3"
+        },*/
+        {
+            name: "Гэр Бүлийн Радио",
+            logo: "stations/images-europe/mongolia/Гэр Бүлийн Радио.png",
+            url: "https://c2.radioboss.fm/stream/394"
+        },
+        {
+            name: "MGL Radio",
+            logo: "stations/images-europe/mongolia/MGL Radio.png",
+            url: "https://s4.ssl-stream.com/listen/mgl_radio/stream"
+        },
+    ],
     "montenegro": [
         {
             name: "RCG",
@@ -8537,6 +8534,11 @@ var stations = {
             url: "http://edge126.rdsnet.ro:84/profm/profm.mp3"
         },
         {
+            name: "Radio 21",
+            logo: "stations/images-europe/romania/Radio 21.png",
+            url: "https://astreaming.edi.ro:8443/Radio21_aac"
+        },
+        {
             name: "Radio Guerrilla",
             logo: "stations/images-europe/romania/Radio Guerrilla.png",
             url: "https://live.guerrillaradio.ro:8443/stream4.aac"
@@ -8565,11 +8567,6 @@ var stations = {
             name: "Rock FM",
             logo: "stations/images-europe/romania/Rock FM.png",
             url: "https://live.rockfm.ro/rockfm.aacp"
-        },
-        {
-            name: "Virgin Radio", // TODO: changes name to Radio 21 on 01.01.27
-            logo: "stations/images-europe/romania/Virgin Radio.png",
-            url: "https://astreaming.edi.ro:8443/VirginRadio_aac"
         },
     ],
     "russia": [
@@ -10837,12 +10834,12 @@ var stations = {
             name: "Magic Radio",
             logo: "stations/images-europe/uk/Magic Radio.png",
             url: "http://84.32.44.251/radiofeeds.php?station=magicnational-aac"
-        },
+        },/*
         {
             name: "Magic Christmas",
             logo: "stations/images-europe/uk/Magic Christmas.png",
             url: "http://84.32.44.251/radiofeeds.php?station=magicchristmas-aac"
-        },
+        },*/
         {
             name: "Magic Classical",
             logo: "stations/images-europe/uk/Magic Classical.png",

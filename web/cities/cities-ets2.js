@@ -701,6 +701,12 @@ var country_properties = {
         code: "md",
         relative_radius: 0.6,
     },
+    "mongolia": {
+        name: "Монгол Улс",
+        name_english: "Mongolia",
+        code: "mn",
+        relative_radius: 1,
+    },
     "morocco": {
         name: "المغرب",
         name_english: "Morocco",
@@ -1211,6 +1217,9 @@ var city_properties = {
     "chernyshevsk": {
         relative_radius: 1.75,
     },
+    "choibalsan": {
+        relative_radius: 1.3,
+    },
     "chinary": {
         relative_radius: 0.5,
     },
@@ -1327,6 +1336,9 @@ var city_properties = {
     },
     "engels": {
         relative_radius: 1.38,
+    },
+    "ereentsav": {
+        relative_radius: 0.7,
     },
     "erzincan": {
         relative_radius: 1.2,
@@ -21207,6 +21219,25 @@ var cities_viva_malta = [
   },
 ];
 
+var cities_eastern_steppe = [
+  {
+    "gameName": "choibalsan",
+    "realName": "Чойбалсан",
+    "country": "mongolia",
+    "x": "287271.1",
+    "y": "124.0352",
+    "z": "-203496.1"
+  },
+  {
+    "gameName": "ereentsav",
+    "realName": "Эрээнцав",
+    "country": "mongolia",
+    "x": "278527.4",
+    "y": "100.0195",
+    "z": "-210562.3"
+  },
+];
+
 cities = cities.concat(cities_rusmap); //RusMap cities
 cities = cities.concat(cities_pm230); //ProMods 2.30 cities
 cities = cities.concat(cities_pm240); //ProMods 2.40 cities
@@ -21263,3 +21294,4 @@ cities = cities.concat(cities_sjmap); // SJMap
 cities = cities.concat(cities_egyptian_libyan); // Egyptian-Libyan Gateway
 cities = cities.concat(cities_enclaves_baleares); // El Enclaves + Baleares
 cities = cities.concat(cities_viva_malta); // Viva Malta
+cities = cities.concat(cities_eastern_steppe); // Eastern Steppe
